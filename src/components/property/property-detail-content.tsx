@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
-import { ExternalLink, Phone, Star } from "lucide-react";
+import { ArrowRight, Check, ExternalLink, Phone, Star } from "lucide-react";
 import { TGCSAStars } from "@/components/atoms/tgcsa-stars";
 import { useTranslations, useLocale } from "next-intl";
 import { Button } from "@/components/ui/button";
@@ -12,7 +12,7 @@ import { PropertyAwards } from "@/components/property/property-awards";
 import { Link } from "@/i18n/navigation";
 import { ChevronDown } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-import { getReviewsForProperty } from "@/data/content";
+import { getReviewsForProperty, restaurants } from "@/data/content";
 import type { Property } from "@/types";
 import type { FaqEntry } from "@/lib/property-faq";
 import { cn } from "@/lib/utils";
@@ -22,6 +22,8 @@ import { recordBookingHandoff } from "@/lib/booking-handoff";
 import { WhatsAppIcon } from "@/components/atoms/whatsapp-icon";
 import { track } from "@/lib/analytics";
 import { PHONE_E164, PHONE_DISPLAY, whatsappLink } from "@/lib/contact";
+
+const GUEST_APP_URL = "https://app.urbanelephant.co.za/guest";
 
 interface PropertyDetailContentProps {
   property: Property;
@@ -111,8 +113,26 @@ export function PropertyDetailContent({ property, faqs = [] }: PropertyDetailCon
   const tailParagraphs = body.slice(2);
   const tailGallery = galleryImages.slice(2);
 
-  const stars = property.starRating ?? 0;
+  const stars = property.gradingPending ? 0 : (property.starRating ?? 0);
+  const hotelKind = stars ? `${stars}-star apartment hotel` : "apartment hotel";
   const propertyReviews = getReviewsForProperty(property.slug);
+
+  // No booking link yet (a property before launch): every booking button turns
+  // into a WhatsApp enquiry instead of pointing at the wrong inventory.
+  const canBook = Boolean(property.bookingUrl);
+  const enquiryHref = whatsappLink(t("enquireMessage", { property: property.name }));
+  const onBookingClick = (source: string) => () =>
+    canBook
+      ? recordBookingHandoff({ property: property.name, source })
+      : track("whatsapp_click", { source, property: property.name });
+  const bookingHref = property.bookingUrl ?? enquiryHref;
+
+  const neighbourhood = property.neighbourhood;
+  const neighbourhoodBody = neighbourhood ? pickLocale(neighbourhood.body, locale) : [];
+  const neighbourhoodRestaurants = (neighbourhood?.restaurants ?? [])
+    .map((slug) => restaurants.find((r) => r.slug === slug))
+    .filter((r): r is NonNullable<typeof r> => Boolean(r));
+  const guestAppItems = t.raw("guestAppItems") as string[];
 
   return (
     <article className="bg-white">
@@ -121,7 +141,7 @@ export function PropertyDetailContent({ property, faqs = [] }: PropertyDetailCon
         {property.heroImage && (
           <Image
             src={property.heroImage}
-            alt={`Urban Elephant at ${property.name}, 4-star apartment hotel in ${pickOptional(property.location, locale) ?? "Cape Town"}`}
+            alt={`Urban Elephant at ${property.name}, ${hotelKind} in ${pickOptional(property.location, locale) ?? "Cape Town"}`}
             fill
             priority
             sizes="100vw"
@@ -151,10 +171,47 @@ export function PropertyDetailContent({ property, faqs = [] }: PropertyDetailCon
                   {property.name}
                 </span>
               </h1>
+              {property.headline && (
+                <p className="text-white text-2xl md:text-3xl font-light tracking-tight mt-6 text-balance">
+                  {pickLocale(property.headline, locale)}
+                </p>
+              )}
               {property.tagline && (
                 <p className="text-white/80 text-base md:text-lg max-w-xl mt-6 text-balance font-light leading-relaxed">
                   {pickOptional(property.tagline, locale)}
                 </p>
+              )}
+              {property.bookingCtas && (
+                <div className="mt-8 flex flex-wrap items-center gap-3">
+                  <Button variant="primary" size="lg" asChild>
+                    <a
+                      href={bookingHref}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={onBookingClick("property_hero")}
+                    >
+                      {canBook ? (
+                        t("bookDirect")
+                      ) : (
+                        <>
+                          <WhatsAppIcon className="w-4 h-4 mr-2" />
+                          {t("enquire")}
+                        </>
+                      )}
+                    </a>
+                  </Button>
+                  <a
+                    href="#amenities"
+                    className="inline-flex h-12 items-center rounded-full border border-white/60 px-6 text-sm font-bold text-white transition-colors hover:bg-white/10"
+                  >
+                    {t("exploreApartments")}
+                  </a>
+                  {!canBook && (
+                    <span className="w-full text-white/70 text-xs uppercase tracking-[0.25em] mt-1">
+                      {t("bookingsOpeningSoon")}
+                    </span>
+                  )}
+                </div>
               )}
             </ScrollReveal>
           </div>
@@ -188,9 +245,22 @@ export function PropertyDetailContent({ property, faqs = [] }: PropertyDetailCon
 
       {/* Image + text interleaving */}
       {interleavedPairs.length > 0 && (
-        <section className="py-24 lg:py-32 space-y-24 lg:space-y-32">
+        <section
+          className={cn(
+            "py-24 lg:py-32",
+            // Before photos arrive the pairs are text only; keep them together.
+            interleavedPairs.some((p) => p.image) ? "space-y-24 lg:space-y-32" : "space-y-6",
+          )}
+        >
           {interleavedPairs.map((pair, i) => (
             <div key={i} className="container mx-auto px-6 lg:px-12">
+              {!pair.image ? (
+                <ScrollReveal className="max-w-3xl mx-auto">
+                  <p className="text-stone-600 text-base lg:text-lg leading-relaxed">
+                    {pair.paragraph}
+                  </p>
+                </ScrollReveal>
+              ) : (
               <div
                 className={`grid lg:grid-cols-12 gap-12 lg:gap-16 items-center ${
                   pair.flip ? "lg:[&>*:first-child]:order-2" : ""
@@ -221,6 +291,7 @@ export function PropertyDetailContent({ property, faqs = [] }: PropertyDetailCon
                   </p>
                 </ScrollReveal>
               </div>
+              )}
             </div>
           ))}
         </section>
@@ -271,7 +342,14 @@ export function PropertyDetailContent({ property, faqs = [] }: PropertyDetailCon
             </h2>
           </ScrollReveal>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-x-10 gap-y-12 max-w-4xl mx-auto">
+          <div
+            className={cn(
+              "grid grid-cols-1 gap-x-10 gap-y-12 mx-auto",
+              property.checkIn
+                ? "md:grid-cols-2 lg:grid-cols-4 max-w-6xl"
+                : "md:grid-cols-3 max-w-4xl",
+            )}
+          >
             <div>
               <p className="text-stone-400 text-[10px] uppercase tracking-[0.3em] mb-3">
                 {t("addressLabel")}
@@ -282,15 +360,38 @@ export function PropertyDetailContent({ property, faqs = [] }: PropertyDetailCon
             </div>
             <div>
               <p className="text-stone-400 text-[10px] uppercase tracking-[0.3em] mb-3">{t("gradingLabel")}</p>
-              <TGCSAStars count={stars} size={18} className="mb-2" />
-              <p className="text-[#24272a] text-lg font-light leading-snug">
-                {t("starApartmentHotel", { stars })}
-              </p>
+              {stars > 0 ? (
+                <>
+                  <TGCSAStars count={stars} size={18} className="mb-2" />
+                  <p className="text-[#24272a] text-lg font-light leading-snug">
+                    {t("starApartmentHotel", { stars })}
+                  </p>
+                </>
+              ) : (
+                <p className="text-[#24272a] text-lg font-light leading-snug">
+                  {t("gradingPending")}
+                </p>
+              )}
             </div>
+            {property.checkIn && property.checkOut && (
+              <div>
+                <p className="text-stone-400 text-[10px] uppercase tracking-[0.3em] mb-3">
+                  {t("checkInOutLabel")}
+                </p>
+                <p className="text-[#24272a] text-lg font-light leading-snug">
+                  {t("checkInOut", { checkIn: property.checkIn, checkOut: property.checkOut })}
+                </p>
+              </div>
+            )}
             <div>
               <p className="text-stone-400 text-[10px] uppercase tracking-[0.3em] mb-3">
-                {t("ratesLabel")}
+                {property.priceRange ? t("ratesLabel") : t("ratesPlainLabel")}
               </p>
+              {!property.priceRange && !canBook && (
+                <p className="text-[#24272a] text-lg font-light leading-snug">
+                  {t("ratesOnOpening")}
+                </p>
+              )}
               {property.priceRange && (
                 <>
                   <p className="text-[#24272a] text-lg font-light leading-snug">
@@ -315,18 +416,13 @@ export function PropertyDetailContent({ property, faqs = [] }: PropertyDetailCon
                 </>
               )}
               <a
-                href={property.bookingUrl}
+                href={bookingHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() =>
-                  recordBookingHandoff({
-                    property: property.name,
-                    source: "property_page",
-                  })
-                }
+                onClick={onBookingClick("property_page")}
                 className="text-[var(--color-brand-anchor)] hover:opacity-70 transition-opacity text-sm mt-2 inline-block"
               >
-                {t("checkAvailability")} →
+                {canBook ? t("checkAvailability") : t("enquire")} →
               </a>
               <p className="text-[var(--color-brand-anchor)] text-xs mt-3 flex items-center gap-1.5">
                 <Star
@@ -344,7 +440,7 @@ export function PropertyDetailContent({ property, faqs = [] }: PropertyDetailCon
       {property.amenities && property.amenities.length > 0 && (
         <>
           <BrandDivider />
-          <section className="py-20 lg:py-28 bg-stone-50">
+          <section id="amenities" className="py-20 lg:py-28 bg-stone-50 scroll-mt-24">
             <div className="container mx-auto px-6 lg:px-12">
               <ScrollReveal className="grid lg:grid-cols-12 gap-x-12 gap-y-8 mb-12">
                 <div className="lg:col-span-3">
@@ -372,6 +468,139 @@ export function PropertyDetailContent({ property, faqs = [] }: PropertyDetailCon
                   </ul>
                 </div>
               </ScrollReveal>
+            </div>
+          </section>
+        </>
+      )}
+
+      {/* Neighbourhood: the streets around the building, with partner restaurants */}
+      {neighbourhood && (
+        <>
+          <BrandDivider withMark />
+          <section className="py-20 lg:py-28">
+            <div className="container mx-auto px-6 lg:px-12">
+              <ScrollReveal className="grid lg:grid-cols-12 gap-x-12 gap-y-8 mb-12">
+                <div className="lg:col-span-3">
+                  <p className="text-[var(--color-brand-anchor)] uppercase tracking-[0.3em] text-xs">
+                    {t("neighbourhoodEyebrow")}
+                  </p>
+                </div>
+                <div className="lg:col-span-9">
+                  <h2 className="text-3xl md:text-4xl text-[#24272a] tracking-tight max-w-xl">
+                    {pickLocale(neighbourhood.heading, locale)}
+                  </h2>
+                  <div className="mt-8 max-w-3xl space-y-5 text-stone-600 text-base lg:text-lg leading-relaxed">
+                    {neighbourhoodBody.map((paragraph, i) => (
+                      <p key={i}>{paragraph}</p>
+                    ))}
+                  </div>
+                </div>
+              </ScrollReveal>
+
+              {neighbourhoodRestaurants.length > 0 && (
+                <div className="grid lg:grid-cols-12 gap-x-12">
+                  <div className="lg:col-start-4 lg:col-span-9 grid sm:grid-cols-2 gap-6">
+                    {neighbourhoodRestaurants.map((r) => (
+                      <ScrollReveal key={r.slug}>
+                        <Link
+                          href="/recommendations"
+                          className="group block h-full border border-stone-200 bg-white hover:border-[var(--color-brand-anchor)] transition-colors"
+                        >
+                          {r.image && (
+                            <div className="relative aspect-[4/3] overflow-hidden bg-stone-100">
+                              <Image
+                                src={r.image}
+                                alt={`${r.name}, recommended by Urban Elephant`}
+                                fill
+                                sizes="(max-width: 640px) 100vw, 33vw"
+                                className="object-cover group-hover:scale-[1.02] transition-transform duration-700 ease-out"
+                              />
+                            </div>
+                          )}
+                          <div className="p-6">
+                            <p className="text-[#24272a] text-xl font-light">{r.name}</p>
+                            {r.description && (
+                              <p className="text-stone-600 text-sm leading-relaxed mt-2">
+                                {pickLocale(r.description, locale)}
+                              </p>
+                            )}
+                            {r.perk && (
+                              <p className="text-[var(--color-brand-anchor)] text-sm mt-3">
+                                {pickLocale(r.perk, locale)}
+                              </p>
+                            )}
+                          </div>
+                        </Link>
+                      </ScrollReveal>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              <ScrollReveal className="grid lg:grid-cols-12 gap-x-12 mt-12">
+                <div className="lg:col-start-4 lg:col-span-9 flex flex-wrap items-baseline justify-between gap-4">
+                  {neighbourhood.closing && (
+                    <p className="pull-quote text-[#24272a] !text-2xl md:!text-3xl">
+                      {pickLocale(neighbourhood.closing, locale)}
+                    </p>
+                  )}
+                  <Link
+                    href="/recommendations"
+                    className="text-[var(--color-brand-anchor)] hover:opacity-70 transition-opacity text-sm inline-flex items-center gap-1.5"
+                  >
+                    {t("neighbourhoodMore")}
+                    <ArrowRight className="w-4 h-4" />
+                  </Link>
+                </div>
+              </ScrollReveal>
+            </div>
+          </section>
+        </>
+      )}
+
+      {/* Guest app */}
+      {property.guestApp && (
+        <>
+          <BrandDivider />
+          <section className="py-20 lg:py-28 bg-[var(--color-brand-wash)]/40 relative overflow-hidden">
+            <div className="container mx-auto px-6 lg:px-12">
+              <div className="grid lg:grid-cols-12 gap-x-12 gap-y-10">
+                <ScrollReveal className="lg:col-span-5">
+                  <p className="text-[var(--color-brand-anchor)] uppercase tracking-[0.3em] text-xs mb-4">
+                    {t("guestAppEyebrow")}
+                  </p>
+                  <h2 className="text-3xl md:text-4xl lg:text-5xl text-[#24272a] tracking-tight">
+                    {t("guestAppHeading")}
+                  </h2>
+                  <p className="text-stone-600 text-base lg:text-lg leading-relaxed mt-6">
+                    {t("guestAppLead")}
+                  </p>
+                  <Button variant="primary" size="lg" asChild className="mt-8">
+                    <a
+                      href={GUEST_APP_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={() =>
+                        track("guest_app_click", { source: "property_page", property: property.name })
+                      }
+                    >
+                      {t("guestAppCta")}
+                      <ExternalLink className="w-4 h-4 ml-2" />
+                    </a>
+                  </Button>
+                </ScrollReveal>
+                <ScrollReveal className="lg:col-start-7 lg:col-span-6">
+                  <p className="text-stone-500 text-sm mb-4">{t("guestAppListIntro")}</p>
+                  <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-3">
+                    {guestAppItems.map((item) => (
+                      <li key={item} className="flex items-start gap-3 text-[#24272a] font-light">
+                        <Check className="w-4 h-4 mt-1 shrink-0 text-[var(--color-brand-anchor)]" aria-hidden />
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </ScrollReveal>
+              </div>
             </div>
           </section>
         </>
@@ -529,6 +758,44 @@ export function PropertyDetailContent({ property, faqs = [] }: PropertyDetailCon
         </>
       )}
 
+      {/* Closing call to action */}
+      {property.bookingCtas && (
+        <>
+          <BrandDivider withMark />
+          <section className="py-24 lg:py-32 bg-stone-50 relative overflow-hidden">
+            <div
+              className="absolute -top-1/2 -right-1/4 w-[60%] h-[180%] opacity-25 blur-3xl pointer-events-none"
+              style={{ background: "var(--gradient-brand)" }}
+            />
+            <ScrollReveal className="container mx-auto px-6 lg:px-12 relative max-w-3xl text-center">
+              <h2 className="text-3xl md:text-4xl lg:text-5xl text-[#24272a] tracking-tight font-light text-balance">
+                {t("finalCtaHeading", { name: property.name })}
+              </h2>
+              <p className="text-stone-600 text-base lg:text-lg leading-relaxed mt-6">
+                {canBook ? t("finalCtaBody") : t("finalCtaBodyOpening")}
+              </p>
+              <Button variant="primary" size="lg" asChild className="mt-8">
+                <a
+                  href={bookingHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={onBookingClick("property_final_cta")}
+                >
+                  {canBook ? (
+                    t("bookDirect")
+                  ) : (
+                    <>
+                      <WhatsAppIcon className="w-4 h-4 mr-2" />
+                      {t("enquire")}
+                    </>
+                  )}
+                </a>
+              </Button>
+            </ScrollReveal>
+          </section>
+        </>
+      )}
+
       {/* Sticky booking bar, appears once user scrolls past hero */}
       <div
         className={`fixed bottom-0 left-0 right-0 z-40 bg-white border-t border-stone-200 shadow-[0_-8px_32px_rgba(0,0,0,0.06)] transition-transform duration-500 ease-out ${
@@ -567,6 +834,7 @@ export function PropertyDetailContent({ property, faqs = [] }: PropertyDetailCon
               <Phone className="w-4 h-4 flex-shrink-0" />
               <span className="sm:hidden">{tHotline("callShort")}</span>
             </a>
+            {canBook && (
             <a
               href={whatsappLink(
                 tHotline("whatsappMessageProperty", { property: property.name }),
@@ -585,21 +853,27 @@ export function PropertyDetailContent({ property, faqs = [] }: PropertyDetailCon
               <WhatsAppIcon className="w-4 h-4 flex-shrink-0" />
               <span className="sm:hidden">{tHotline("whatsappShort")}</span>
             </a>
+            )}
             <Button variant="primary" size="lg" asChild className="flex-[1.4] sm:flex-none">
               <a
-                href={property.bookingUrl}
+                href={bookingHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() =>
-                  recordBookingHandoff({
-                    property: property.name,
-                    source: "property_sticky",
-                  })
-                }
+                onClick={onBookingClick("property_sticky")}
               >
-                <span className="sm:hidden">{t("bookShort")}</span>
-                <span className="hidden sm:inline">{t("checkAvailability")}</span>
-                <ExternalLink className="w-4 h-4 ml-2 hidden sm:inline" />
+                {canBook ? (
+                  <>
+                    <span className="sm:hidden">{t("bookShort")}</span>
+                    <span className="hidden sm:inline">{t("checkAvailability")}</span>
+                    <ExternalLink className="w-4 h-4 ml-2 hidden sm:inline" />
+                  </>
+                ) : (
+                  <>
+                    <WhatsAppIcon className="w-4 h-4 mr-2" />
+                    <span className="sm:hidden">{t("enquireShort")}</span>
+                    <span className="hidden sm:inline">{t("enquire")}</span>
+                  </>
+                )}
               </a>
             </Button>
           </div>

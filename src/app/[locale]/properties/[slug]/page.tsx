@@ -1,6 +1,6 @@
 import { setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
-import { properties, getPropertyBySlug } from "@/data/content";
+import { allProperties, getPropertyBySlug } from "@/data/content";
 import { PropertyDetailContent } from "@/components/property/property-detail-content";
 import { propertyFaqs } from "@/lib/property-faq";
 import {
@@ -17,7 +17,7 @@ type Props = {
 };
 
 export function generateStaticParams() {
-  return properties.map((p) => ({ slug: p.slug }));
+  return allProperties.map((p) => ({ slug: p.slug }));
 }
 
 export async function generateMetadata({
@@ -29,9 +29,10 @@ export async function generateMetadata({
   const property = getPropertyBySlug(slug);
   if (!property) return {};
   const lc = locale as Locale;
-  const title = `Urban Elephant at ${property.name}`;
+  const title = property.seo?.title ?? `Urban Elephant at ${property.name}`;
   const description =
-    pickOptional(property.tagline, lc)
+    pickOptional(property.seo?.description, lc)
+    ?? pickOptional(property.tagline, lc)
     ?? pickOptional(property.description, lc)?.[0]
     ?? "Luxury apartment hotel in Cape Town.";
   return detailPageMetadata({
@@ -50,7 +51,7 @@ export default async function PropertyDetailPage({ params }: Props) {
   const property = getPropertyBySlug(slug);
   if (!property) notFound();
 
-  const faqs = propertyFaqs(property);
+  const faqs = property.faqs ?? propertyFaqs(property);
 
   return (
     <>

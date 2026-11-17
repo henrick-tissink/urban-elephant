@@ -66,6 +66,35 @@ export interface Property {
   featured?: boolean;
   order?: number;
   awards?: PropertyAward[];
+  /**
+   * Kept off every list (homepage, /properties, hero strip, footer, booking
+   * picker, contact form) while the page is still being prepared for launch.
+   * The page itself is reachable at its URL and is in the sitemap.
+   */
+  unlisted?: boolean;
+  /** Short line in the hero, under the name ("Your Cape Town. Your Neighbourhood."). */
+  headline?: Localized<string>;
+  /** Overrides the default "Urban Elephant at {name}" title and tagline description. */
+  seo?: { title: string; description: Localized<string> };
+  /** Grading applied for but not yet awarded: shown instead of the star badge. */
+  gradingPending?: boolean;
+  /** Shown in Practicalities when set, e.g. "15:00". */
+  checkIn?: string;
+  checkOut?: string;
+  /** Optional neighbourhood section, placed after Amenities. */
+  neighbourhood?: {
+    heading: Localized<string>;
+    body: Localized<string[]>;
+    closing?: Localized<string>;
+    /** Restaurant slugs from `restaurants` to show as cards. */
+    restaurants?: string[];
+  };
+  /** Book Direct buttons in the hero and a closing call to action after the gallery. */
+  bookingCtas?: boolean;
+  /** Show the Urban Elephant guest app section. */
+  guestApp?: boolean;
+  /** Property-specific FAQs, used instead of the generated set. */
+  faqs?: { q: Localized<string>; a: Localized<string> }[];
 }
 
 export type PropertyCard = Property;

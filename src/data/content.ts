@@ -110,6 +110,19 @@ const AMENITY_I18N: Record<string, { af: string; de: string; fr: string; da: str
     fr: "Parking sécurisé",
     da: "Sikker parkering",
   },
+  "Rooftop Swimming Pool": { af: "Dakswembad", de: "Swimmingpool auf dem Dach", fr: "Piscine sur le toit", da: "Swimmingpool på taget" },
+  "Communal Outdoor Relaxation Areas": { af: "Gemeenskaplike Buitelug-ontspanningsareas", de: "Gemeinschaftliche Entspannungsbereiche im Freien", fr: "Espaces de détente extérieurs communs", da: "Fælles udendørs afslapningsområder" },
+  "Outdoor Entertainment & Braai Facilities": { af: "Buitelug-onthaal- & Braaigeriewe", de: "Außenbereich mit Grill- und Unterhaltungsmöglichkeiten", fr: "Espace extérieur avec barbecue (braai)", da: "Udendørs opholds- og grillfaciliteter" },
+  "24 Hour Building Concierge": { af: "24-uur Gebou-concierge", de: "24-Stunden-Concierge im Gebäude", fr: "Conciergerie de l'immeuble 24h/24", da: "Concierge i bygningen døgnet rundt" },
+  "Controlled Building Access": { af: "Beheerde Toegang tot die Gebou", de: "Kontrollierter Gebäudezugang", fr: "Accès contrôlé à l'immeuble", da: "Kontrolleret adgang til bygningen" },
+  "CCTV Security": { af: "CCTV-sekuriteit", de: "Videoüberwachung", fr: "Vidéosurveillance", da: "Videoovervågning" },
+  "Professional Guest Relations": { af: "Professionele Gasteverhoudinge", de: "Professionelle Gästebetreuung", fr: "Service Guest Relations professionnel", da: "Professionel gæsteservice" },
+  "Urban Elephant Digital Guest App": { af: "Urban Elephant Digitale Gaste-app", de: "Digitale Gäste-App von Urban Elephant", fr: "Application client Urban Elephant", da: "Urban Elephants digitale gæsteapp" },
+  "Airport Transfers": { af: "Lughawevervoer", de: "Flughafentransfers", fr: "Transferts aéroport", da: "Lufthavnstransfers" },
+  "Tours & Experiences": { af: "Toere & Belewenisse", de: "Touren & Erlebnisse", fr: "Excursions et expériences", da: "Ture og oplevelser" },
+  "Restaurant Recommendations": { af: "Restaurant-aanbevelings", de: "Restaurantempfehlungen", fr: "Recommandations de restaurants", da: "Restaurantanbefalinger" },
+  "Exclusive Local Offers": { af: "Eksklusiewe Plaaslike Aanbiedinge", de: "Exklusive lokale Angebote", fr: "Offres locales exclusives", da: "Eksklusive lokale tilbud" },
+  "Guest Support & Assistance": { af: "Gasteondersteuning & Hulp", de: "Gästeservice & Unterstützung", fr: "Assistance aux clients", da: "Gæstesupport og hjælp" },
 };
 
 const amenities = (names: string[]) =>
@@ -135,7 +148,7 @@ export const siteSettings: SiteSettings = {
   bookNowUrl: "https://book.nightsbridge.com/30034",
 };
 
-export const properties: Property[] = [
+export const allProperties: Property[] = [
   {
     _id: "property-16-on-bree",
     slug: "16-on-bree",
@@ -466,7 +479,262 @@ export const properties: Property[] = [
       { provider: "booking.com", score: 8.4, year: 2026, pdf: "/awards/flamingo-express.pdf" },
     ],
   },
+  // The Landings: Niles' brief of 17 Nov 2026. Unlisted until photos and its
+  // Nightsbridge link arrive. No star grading, reviews or awards yet: TGCSA
+  // grading is in progress and the brief says not to borrow another
+  // property's. Add bookingUrl, heroImage and gallery, then drop `unlisted`.
+  {
+    _id: "property-the-landings",
+    slug: "the-landings-cape-town",
+    shortLocation: "Cape Town City Centre",
+    name: "The Landings",
+    unlisted: true,
+    headline: {
+      en: "Your Cape Town. Your Neighbourhood.",
+      af: "Jou Kaapstad. Jou Buurt.",
+      de: "Ihr Kapstadt. Ihre Nachbarschaft.",
+      fr: "Votre Cap. Votre quartier.",
+      da: "Dit Cape Town. Dit kvarter.",
+    },
+    tagline: {
+      en: "Contemporary apartment-hotel living, a rooftop escape and the very best of Bree Street on your doorstep.",
+      af: "Eietydse woonstelhotel-lewe, 'n ontvlugting op die dak en die heel beste van Bree Street op jou drumpel.",
+      de: "Zeitgemäßes Wohnen im Apartmenthotel, eine Auszeit auf dem Dach und das Beste der Bree Street direkt vor Ihrer Tür.",
+      fr: "Un appart-hôtel contemporain, une évasion sur le toit et le meilleur de Bree Street à votre porte.",
+      da: "Moderne lejlighedshotel, et frirum på taget og det allerbedste af Bree Street lige uden for døren.",
+    },
+    description: {
+      en: [
+        "Welcome to The Landings, the newest addition to Urban Elephant Hotels & Tours, perfectly positioned on Pepper Street in the heart of Cape Town.",
+        "Beautifully designed city apartments meet thoughtful hospitality, giving guests the freedom of their own space with the reassurance of an established hotel brand.",
+        "From morning coffees and leisurely rooftop afternoons to evenings discovering our favourite neighbourhood restaurants, The Landings puts guests at the centre of it all.",
+        "Here, you're not simply visiting Cape Town. You're part of the neighbourhood.",
+        "A fresh new address. A familiar Urban Elephant welcome.",
+      ],
+      af: [
+        "Welkom by The Landings, die nuutste toevoeging tot Urban Elephant Hotels & Tours, perfek geleë in Pepper Street in die hart van Kaapstad.",
+        "Pragtig ontwerpte stadswoonstelle ontmoet deurdagte gasvryheid, wat gaste die vryheid van hul eie ruimte gee met die gerusstelling van 'n gevestigde hotelhandelsmerk.",
+        "Van oggendkoffie en rustige middae op die dak tot aande waarin jy ons gunsteling-restaurante in die buurt ontdek: The Landings plaas gaste in die middel van dit alles.",
+        "Hier besoek jy nie net Kaapstad nie. Jy is deel van die buurt.",
+        "'n Vars nuwe adres. 'n Bekende Urban Elephant-verwelkoming.",
+      ],
+      de: [
+        "Willkommen im The Landings, dem neuesten Haus von Urban Elephant Hotels & Tours, perfekt gelegen in der Pepper Street im Herzen von Kapstadt.",
+        "Wunderschön gestaltete Stadtapartments treffen auf aufmerksame Gastfreundschaft: die Freiheit eines eigenen Zuhauses mit der Sicherheit einer etablierten Hotelmarke.",
+        "Vom Morgenkaffee über entspannte Nachmittage auf dem Dach bis zu Abenden in unseren Lieblingsrestaurants der Nachbarschaft: Im The Landings sind Sie mittendrin.",
+        "Hier besuchen Sie Kapstadt nicht einfach. Sie werden Teil der Nachbarschaft.",
+        "Eine frische neue Adresse. Ein vertrautes Urban-Elephant-Willkommen.",
+      ],
+      fr: [
+        "Bienvenue au The Landings, la toute dernière adresse d'Urban Elephant Hotels & Tours, idéalement située sur Pepper Street, au cœur du Cap.",
+        "Des appartements urbains magnifiquement conçus et une hospitalité attentionnée : la liberté d'un espace à soi, avec l'assurance d'une marque hôtelière reconnue.",
+        "Du café du matin aux après-midis tranquilles sur le toit, jusqu'aux soirées dans nos restaurants préférés du quartier, The Landings vous place au centre de tout.",
+        "Ici, vous ne visitez pas simplement Le Cap. Vous faites partie du quartier.",
+        "Une nouvelle adresse. L'accueil Urban Elephant que vous connaissez.",
+      ],
+      da: [
+        "Velkommen til The Landings, den nyeste tilføjelse til Urban Elephant Hotels & Tours, perfekt placeret på Pepper Street i hjertet af Cape Town.",
+        "Smukt indrettede bylejligheder møder omtænksom gæstfrihed: friheden ved dit eget sted med trygheden fra et etableret hotelbrand.",
+        "Fra morgenkaffen og dovne eftermiddage på taget til aftener i vores yndlingsrestauranter i kvarteret: The Landings sætter dig midt i det hele.",
+        "Her besøger du ikke bare Cape Town. Du er en del af kvarteret.",
+        "En frisk ny adresse. En velkendt Urban Elephant-velkomst.",
+      ],
+    },
+    location: {
+      en: "Pepper Street, Cape Town City Centre",
+      af: "Pepper Street, Kaapstad Middestad",
+      de: "Pepper Street, Kapstadt Zentrum",
+      fr: "Pepper Street, centre-ville du Cap",
+      da: "Pepper Street, Cape Towns centrum",
+    },
+    address: "15 Pepper Street, Cape Town City Centre, Cape Town, 8001, South Africa",
+    postalAddress: {
+      street: "15 Pepper Street",
+      locality: "Cape Town City Centre, Cape Town",
+      postalCode: "8001",
+      country: "ZA",
+    },
+    seo: {
+      title: "The Landings Cape Town | Urban Elephant Hotels & Tours",
+      description: {
+        en: "Discover The Landings by Urban Elephant in Cape Town. Contemporary city apartments near Bree Street, rooftop pool, local experiences and exceptional hospitality.",
+        af: "Ontdek The Landings deur Urban Elephant in Kaapstad. Eietydse stadswoonstelle naby Bree Street, 'n dakswembad, plaaslike belewenisse en uitsonderlike gasvryheid.",
+        de: "Entdecken Sie The Landings von Urban Elephant in Kapstadt. Moderne Stadtapartments nahe der Bree Street, Dachpool, lokale Erlebnisse und außergewöhnliche Gastfreundschaft.",
+        fr: "Découvrez The Landings by Urban Elephant au Cap. Appartements urbains contemporains près de Bree Street, piscine sur le toit, expériences locales et hospitalité exceptionnelle.",
+        da: "Oplev The Landings by Urban Elephant i Cape Town. Moderne bylejligheder tæt på Bree Street, pool på taget, lokale oplevelser og enestående gæstfrihed.",
+      },
+    },
+    gradingPending: true,
+    checkIn: "15:00",
+    checkOut: "10:00",
+    amenities: amenities([
+      "Rooftop Swimming Pool",
+      "Communal Outdoor Relaxation Areas",
+      "Outdoor Entertainment & Braai Facilities",
+      "24 Hour Building Concierge",
+      "Controlled Building Access",
+      "CCTV Security",
+      "Professional Guest Relations",
+      "Urban Elephant Digital Guest App",
+      "Airport Transfers",
+      "Tours & Experiences",
+      "Restaurant Recommendations",
+      "Exclusive Local Offers",
+      "Guest Support & Assistance",
+    ]),
+    neighbourhood: {
+      heading: {
+        en: "Bree Street is your playground.",
+        af: "Bree Street is jou speelgrond.",
+        de: "Die Bree Street ist Ihr Spielplatz.",
+        fr: "Bree Street est votre terrain de jeu.",
+        da: "Bree Street er din legeplads.",
+      },
+      body: {
+        en: [
+          "At The Landings, Bree Street is more than a nearby destination. It's part of the experience.",
+          "Step outside and discover one of Cape Town's most exciting neighbourhoods, celebrated for its independent cafés, exceptional restaurants, cocktail bars and unmistakable creative energy.",
+          "Explore our local favourites, including Vixi and Mulino, and discover the neighbourhood through Urban Elephant's personal recommendations and local connections. From leisurely lunches and memorable dinners to spontaneous evenings out, the best of Cape Town is waiting just around the corner.",
+        ],
+        af: [
+          "By The Landings is Bree Street meer as 'n bestemming naby. Dit is deel van die belewenis.",
+          "Stap buitentoe en ontdek een van Kaapstad se opwindendste buurte, bekend vir sy onafhanklike kafees, uitsonderlike restaurante, kemerkelkiekroeë en onmiskenbare kreatiewe energie.",
+          "Verken ons plaaslike gunstelinge, insluitend Vixi en Mulino, en ontdek die buurt deur Urban Elephant se persoonlike aanbevelings en plaaslike kontakte. Van rustige middagetes en onvergeetlike aandetes tot spontane aande uit: die beste van Kaapstad wag net om die draai.",
+        ],
+        de: [
+          "Im The Landings ist die Bree Street mehr als ein Ziel in der Nähe. Sie ist Teil des Erlebnisses.",
+          "Treten Sie vor die Tür und entdecken Sie eines der spannendsten Viertel Kapstadts, bekannt für unabhängige Cafés, hervorragende Restaurants, Cocktailbars und eine unverwechselbare kreative Energie.",
+          "Entdecken Sie unsere lokalen Favoriten, darunter Vixi und Mulino, und lernen Sie die Nachbarschaft durch die persönlichen Empfehlungen und lokalen Kontakte von Urban Elephant kennen. Von entspannten Mittagessen und unvergesslichen Abendessen bis zu spontanen Abenden in der Stadt: Das Beste von Kapstadt wartet gleich um die Ecke.",
+        ],
+        fr: [
+          "Au The Landings, Bree Street est bien plus qu'une destination voisine. Elle fait partie de l'expérience.",
+          "Sortez et découvrez l'un des quartiers les plus vivants du Cap, réputé pour ses cafés indépendants, ses restaurants d'exception, ses bars à cocktails et son énergie créative inimitable.",
+          "Découvrez nos adresses préférées, dont Vixi et Mulino, et explorez le quartier grâce aux recommandations personnelles et aux contacts locaux d'Urban Elephant. Des déjeuners sans hâte aux dîners mémorables en passant par les soirées improvisées, le meilleur du Cap vous attend au coin de la rue.",
+        ],
+        da: [
+          "På The Landings er Bree Street mere end et sted i nærheden. Den er en del af oplevelsen.",
+          "Gå udenfor og oplev et af Cape Towns mest spændende kvarterer, kendt for sine uafhængige caféer, fremragende restauranter, cocktailbarer og umiskendelige kreative energi.",
+          "Udforsk vores lokale favoritter, blandt andet Vixi og Mulino, og lær kvarteret at kende gennem Urban Elephants personlige anbefalinger og lokale forbindelser. Fra lange frokoster og mindeværdige middage til spontane aftener i byen: Det bedste af Cape Town venter lige om hjørnet.",
+        ],
+      },
+      closing: {
+        en: "Come as a visitor. Leave feeling like a local.",
+        af: "Kom as 'n besoeker. Vertrek soos 'n plaaslike inwoner.",
+        de: "Kommen Sie als Gast. Gehen Sie als Einheimischer.",
+        fr: "Arrivez en visiteur. Repartez comme un habitant.",
+        da: "Kom som gæst. Tag af sted som en lokal.",
+      },
+      restaurants: ["vixi-social-house", "mulino"],
+    },
+    guestApp: true,
+    bookingCtas: true,
+    faqs: [
+      {
+        q: {
+          en: "Where is The Landings located?",
+          af: "Waar is The Landings geleë?",
+          de: "Wo befindet sich The Landings?",
+          fr: "Où se trouve The Landings ?",
+          da: "Hvor ligger The Landings?",
+        },
+        a: {
+          en: "The Landings is located at 15 Pepper Street in Cape Town's city centre, moments from Bree Street and its restaurants, cafés and nightlife.",
+          af: "The Landings is geleë te Pepper Street 15 in Kaapstad se middestad, oomblikke van Bree Street en sy restaurante, kafees en naglewe.",
+          de: "The Landings befindet sich in der 15 Pepper Street im Zentrum von Kapstadt, nur wenige Schritte von der Bree Street mit ihren Restaurants, Cafés und ihrem Nachtleben entfernt.",
+          fr: "The Landings se trouve au 15 Pepper Street, dans le centre-ville du Cap, à deux pas de Bree Street, de ses restaurants, de ses cafés et de sa vie nocturne.",
+          da: "The Landings ligger på 15 Pepper Street i Cape Towns centrum, få øjeblikke fra Bree Street og dens restauranter, caféer og natteliv.",
+        },
+      },
+      {
+        q: {
+          en: "Does The Landings have a swimming pool?",
+          af: "Het The Landings 'n swembad?",
+          de: "Hat The Landings einen Swimmingpool?",
+          fr: "The Landings dispose-t-il d'une piscine ?",
+          da: "Har The Landings en swimmingpool?",
+        },
+        a: {
+          en: "The development includes a communal rooftop swimming pool and outdoor relaxation areas. Guest access is subject to the facilities being operational.",
+          af: "Die ontwikkeling sluit 'n gemeenskaplike dakswembad en buitelug-ontspanningsareas in. Toegang vir gaste is onderhewig daaraan dat die fasiliteite in werking is.",
+          de: "Zur Anlage gehören ein gemeinschaftlicher Swimmingpool auf dem Dach und Entspannungsbereiche im Freien. Der Zugang für Gäste setzt voraus, dass die Einrichtungen in Betrieb sind.",
+          fr: "La résidence comprend une piscine commune sur le toit et des espaces de détente en plein air. L'accès des clients dépend de la mise en service des installations.",
+          da: "Bygningen har en fælles swimmingpool på taget og udendørs afslapningsområder. Gæsters adgang forudsætter, at faciliteterne er i drift.",
+        },
+      },
+      {
+        q: {
+          en: "Is The Landings four-star graded?",
+          af: "Is The Landings vier-ster gegradeer?",
+          de: "Ist The Landings mit vier Sternen klassifiziert?",
+          fr: "The Landings est-il classé quatre étoiles ?",
+          da: "Er The Landings klassificeret med fire stjerner?",
+        },
+        a: {
+          en: "Official grading through the Tourism Grading Council of South Africa (TGCSA) is currently underway. The confirmed grading will be displayed once awarded.",
+          af: "Amptelike gradering deur die Tourism Grading Council of South Africa (TGCSA) is tans aan die gang. Die bevestigde gradering sal gewys word sodra dit toegeken is.",
+          de: "Die offizielle Klassifizierung durch den Tourism Grading Council of South Africa (TGCSA) läuft derzeit. Die bestätigte Klassifizierung wird angezeigt, sobald sie vergeben ist.",
+          fr: "Le classement officiel par le Tourism Grading Council of South Africa (TGCSA) est en cours. Le classement confirmé sera affiché dès qu'il aura été attribué.",
+          da: "Den officielle klassificering hos Tourism Grading Council of South Africa (TGCSA) er i gang. Den bekræftede klassificering vises, så snart den er tildelt.",
+        },
+      },
+      {
+        q: {
+          en: "What time is check-in and check-out?",
+          af: "Hoe laat is inboek en uitboek?",
+          de: "Wann sind Check-in und Check-out?",
+          fr: "À quelle heure sont l'arrivée et le départ ?",
+          da: "Hvornår er check-in og check-ud?",
+        },
+        a: {
+          en: "Check-in is from 15:00 (3 PM), and check-out is by 10:00 (10 AM).",
+          af: "Inboek is vanaf 15:00 en uitboek is teen 10:00.",
+          de: "Check-in ist ab 15:00 Uhr, Check-out bis 10:00 Uhr.",
+          fr: "L'arrivée se fait à partir de 15h00 et le départ au plus tard à 10h00.",
+          da: "Check-in er fra kl. 15:00, og check-ud er senest kl. 10:00.",
+        },
+      },
+      {
+        q: {
+          en: "Can Urban Elephant arrange tours and transfers?",
+          af: "Kan Urban Elephant toere en vervoer reël?",
+          de: "Kann Urban Elephant Touren und Transfers organisieren?",
+          fr: "Urban Elephant peut-il organiser des excursions et des transferts ?",
+          da: "Kan Urban Elephant arrangere ture og transfers?",
+        },
+        a: {
+          en: "Yes. Our guest relations team can arrange airport transfers, private tours, sightseeing experiences and other memorable Cape Town adventures.",
+          af: "Ja. Ons gasteverhoudinge-span kan lughawevervoer, privaat toere, besigtigingsbelewenisse en ander onvergeetlike Kaapstadse avonture reël.",
+          de: "Ja. Unser Guest-Relations-Team organisiert Flughafentransfers, private Touren, Sightseeing-Erlebnisse und weitere unvergessliche Abenteuer in Kapstadt.",
+          fr: "Oui. Notre équipe Guest Relations peut organiser vos transferts aéroport, des visites privées, des excursions et d'autres aventures mémorables au Cap.",
+          da: "Ja. Vores Guest Relations-team kan arrangere lufthavnstransfers, private ture, sightseeing og andre mindeværdige eventyr i Cape Town.",
+        },
+      },
+      {
+        q: {
+          en: "Can I book directly with Urban Elephant?",
+          af: "Kan ek direk by Urban Elephant bespreek?",
+          de: "Kann ich direkt bei Urban Elephant buchen?",
+          fr: "Puis-je réserver directement auprès d'Urban Elephant ?",
+          da: "Kan jeg booke direkte hos Urban Elephant?",
+        },
+        a: {
+          en: "Absolutely. Book directly through Urban Elephant and enjoy our Pride Promise, offering 10% off direct bookings.",
+          af: "Beslis. Bespreek direk by Urban Elephant en geniet ons Pride Promise: 10% afslag op direkte besprekings.",
+          de: "Selbstverständlich. Buchen Sie direkt bei Urban Elephant und profitieren Sie von unserem Pride Promise: 10% Rabatt auf Direktbuchungen.",
+          fr: "Bien sûr. Réservez directement auprès d'Urban Elephant et profitez de notre Pride Promise : 10% de réduction sur les réservations directes.",
+          da: "Absolut. Book direkte hos Urban Elephant og få vores Pride Promise: 10% rabat på direkte bookinger.",
+        },
+      },
+    ],
+    order: 5,
+  },
 ];
+
+/**
+ * Properties shown on lists (homepage, /properties, hero strip, footer,
+ * booking picker, contact form). Unlisted ones still have a page at their URL.
+ */
+export const properties: Property[] = allProperties.filter((p) => !p.unlisted);
 
 // Tour copy lifted from the live urbanelephant.co.za "Tours" page so the new
 // site stops rendering empty detail pages. Prices and descriptions are Niles'
@@ -1362,7 +1630,7 @@ export const recommendationsLetter = {
 export const investorBrochureUrl = "/documents/investor-brochure.pdf";
 
 export function getPropertyBySlug(slug: string): Property | undefined {
-  return properties.find((p) => p.slug === slug);
+  return allProperties.find((p) => p.slug === slug);
 }
 
 export function getTourBySlug(slug: string): Tour | undefined {

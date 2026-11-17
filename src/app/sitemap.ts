@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { properties, tours } from "@/data/content";
+import { allProperties, tours } from "@/data/content";
 import { routing } from "@/i18n/routing";
 import { localizedUrl } from "@/lib/seo";
 
@@ -39,7 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/property-application", changeFrequency: "monthly", priority: 0.5 },
     { path: "/contact", changeFrequency: "monthly", priority: 0.6 },
     { path: "/privacy-policy", changeFrequency: "yearly", priority: 0.2 },
-    ...properties.map(
+    ...allProperties.map(
       (p): Entry => ({
         path: `/properties/${p.slug}`,
         changeFrequency: "weekly",

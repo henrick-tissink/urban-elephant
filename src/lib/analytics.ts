@@ -26,7 +26,8 @@ export type AnalyticsEvent =
   | "rescue_whatsapp" // took the WhatsApp offer on the way back
   | "rescue_dismiss" // closed the rescue panel without taking it
   | "callback_open" // opened the out-of-hours callback form
-  | "callback_submit"; // submitted a callback request
+  | "callback_submit" // submitted a callback request
+  | "guest_app_click"; // opened the guest app from a property page
 
 export function track(event: AnalyticsEvent, params?: TrackParams): void {
   if (typeof window === "undefined") return;
