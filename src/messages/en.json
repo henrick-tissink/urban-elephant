@@ -317,19 +317,21 @@
     "finalCtaBodyOpening": "Bookings open soon. Message us on WhatsApp and we'll let you know the moment they do.",
     "launchBadge": "Brand new · Room photos coming soon",
     "ownerEyebrow": "Own an apartment at {name}?",
-    "ownerHeading": "Be one of the first to join Urban Elephant at {name}.",
-    "ownerLead": "{name} is brand new, and we're inviting owners in the building to bring their apartments into the Urban Elephant family. It runs the way 16 On Bree does: we style and photograph your apartment, fill the calendar, welcome every guest and keep it spotless. You own it; we take care of the rest.",
-    "ownerListIntro": "What we handle for you:",
+    "ownerHeading": "Join a four-star hotel, not a management company.",
+    "ownerLead": "Urban Elephant is an officially graded four-star hotel in every sense of the word, and one of Cape Town's top-ranked hotel brands. We handpick every apartment that carries our name, so joining us is a privilege, and at {name} we're now welcoming the building's first owners.",
+    "ownerListIntro": "What partnership means:",
     "ownerItems": [
-      "Styling, furnishing and photography",
-      "Bookings on every channel, plus our own direct guests",
-      "A personal welcome and our guest app for every guest",
-      "Cleaning, upkeep and trusted service providers",
-      "Your apartment under an established Cape Town hotel brand"
+      "A share of everything your guests spend, not just the room",
+      "A four-star hotel brand and its direct guests behind your apartment",
+      "Styling, furnishing and professional photography",
+      "Concierge, guest relations and our guest app for every stay",
+      "Housekeeping, upkeep and trusted service providers"
     ],
-    "ownerCta": "Apply to join",
+    "ownerCta": "Apply to partner",
     "ownerWhatsapp": "Talk to us on WhatsApp",
-    "ownerWhatsappMessage": "Hi Urban Elephant, I own an apartment at {property} and I'd like to hear about joining."
+    "ownerWhatsappMessage": "Hi Urban Elephant, I own an apartment at {property} and I'd like to hear about joining.",
+    "ownerIncomeHeading": "We share all our income with our partners.",
+    "ownerIncomeBody": "Not just the bed. Tours, transfers, early check-in fees and every extra a guest books with us: you share in all of it. Most managers share the room rate. We share everything."
   },
   "tours": {
     "title": "Tours & Experiences",

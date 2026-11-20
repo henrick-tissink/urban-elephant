@@ -317,19 +317,21 @@
     "finalCtaBodyOpening": "Buchungen sind bald möglich. Schreiben Sie uns auf WhatsApp, und wir melden uns, sobald es so weit ist.",
     "launchBadge": "Ganz neu · Zimmerfotos folgen in Kürze",
     "ownerEyebrow": "Sie besitzen ein Apartment im {name}?",
-    "ownerHeading": "Gehören Sie zu den Ersten, die mit Urban Elephant im {name} starten.",
-    "ownerLead": "Das {name} ist ganz neu, und wir laden die Eigentümer im Haus ein, ihre Apartments in die Urban-Elephant-Familie zu bringen. Es läuft wie im 16 On Bree: Wir gestalten und fotografieren Ihr Apartment, füllen den Kalender, begrüßen jeden Gast und halten alles makellos. Es gehört Ihnen; um den Rest kümmern wir uns.",
-    "ownerListIntro": "Was wir für Sie übernehmen:",
+    "ownerHeading": "Werden Sie Teil eines Vier-Sterne-Hotels, nicht einer Verwaltungsfirma.",
+    "ownerLead": "Urban Elephant ist ein offiziell klassifiziertes Vier-Sterne-Hotel im wahrsten Sinne des Wortes und eine der bestbewerteten Hotelmarken Kapstadts. Wir wählen jedes Apartment, das unseren Namen trägt, selbst aus. Bei uns dabei zu sein ist ein Privileg, und im {name} heißen wir jetzt die ersten Eigentümer des Hauses willkommen.",
+    "ownerListIntro": "Was Partnerschaft bedeutet:",
     "ownerItems": [
-      "Einrichtung, Ausstattung und Fotografie",
-      "Buchungen über alle Kanäle, dazu unsere eigenen Direktgäste",
-      "Ein persönlicher Empfang und unsere Gäste-App für jeden Gast",
-      "Reinigung, Instandhaltung und verlässliche Dienstleister",
-      "Ihr Apartment unter einer etablierten Hotelmarke in Kapstadt"
+      "Ein Anteil an allem, was Ihre Gäste ausgeben, nicht nur am Zimmer",
+      "Eine Vier-Sterne-Hotelmarke und ihre Direktgäste hinter Ihrem Apartment",
+      "Einrichtung, Ausstattung und professionelle Fotografie",
+      "Concierge, Guest Relations und unsere Gäste-App für jeden Aufenthalt",
+      "Housekeeping, Instandhaltung und verlässliche Dienstleister"
     ],
-    "ownerCta": "Jetzt bewerben",
+    "ownerCta": "Als Partner bewerben",
     "ownerWhatsapp": "Schreiben Sie uns auf WhatsApp",
-    "ownerWhatsappMessage": "Hallo Urban Elephant, ich besitze ein Apartment im {property} und möchte mehr über eine Partnerschaft erfahren."
+    "ownerWhatsappMessage": "Hallo Urban Elephant, ich besitze ein Apartment im {property} und möchte mehr über eine Partnerschaft erfahren.",
+    "ownerIncomeHeading": "Wir teilen alle unsere Einnahmen mit unseren Partnern.",
+    "ownerIncomeBody": "Nicht nur das Bett. Touren, Transfers, Gebühren für frühen Check-in und jedes Extra, das ein Gast bei uns bucht: Sie sind an allem beteiligt. Die meisten Verwalter teilen den Zimmerpreis. Wir teilen alles."
   },
   "tours": {
     "title": "Touren & Erlebnisse",

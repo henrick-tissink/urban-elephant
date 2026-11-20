@@ -317,19 +317,21 @@
     "finalCtaBodyOpening": "Booking åbner snart. Skriv til os på WhatsApp, så giver vi besked, så snart den gør.",
     "launchBadge": "Helt nyt · Billeder af lejlighederne kommer snart",
     "ownerEyebrow": "Ejer du en lejlighed i {name}?",
-    "ownerHeading": "Bliv en af de første hos Urban Elephant i {name}.",
-    "ownerLead": "{name} er helt nyt, og vi inviterer ejerne i bygningen til at tage deres lejligheder med i Urban Elephant-familien. Det kører ligesom 16 On Bree: Vi indretter og fotograferer din lejlighed, fylder kalenderen, byder hver gæst velkommen og holder den skinnende ren. Du ejer den; vi klarer resten.",
-    "ownerListIntro": "Det tager vi os af:",
+    "ownerHeading": "Bliv en del af et firestjernet hotel, ikke et administrationsselskab.",
+    "ownerLead": "Urban Elephant er et officielt klassificeret firestjernet hotel i ordets fulde betydning og et af Cape Towns højest rangerede hotelbrands. Vi udvælger selv hver lejlighed, der bærer vores navn, så det er et privilegium at blive en del af os, og i {name} byder vi nu bygningens første ejere velkommen.",
+    "ownerListIntro": "Det betyder partnerskab:",
     "ownerItems": [
-      "Indretning, møbler og fotografering",
-      "Bookinger på alle kanaler plus vores egne direkte gæster",
-      "En personlig velkomst og vores gæsteapp til hver gæst",
-      "Rengøring, vedligeholdelse og pålidelige leverandører",
-      "Din lejlighed under et etableret hotelbrand i Cape Town"
+      "En andel af alt, hvad dine gæster bruger, ikke kun værelset",
+      "Et firestjernet hotelbrand og dets direkte gæster bag din lejlighed",
+      "Indretning, møbler og professionel fotografering",
+      "Concierge, Guest Relations og vores gæsteapp til hvert ophold",
+      "Rengøring, vedligeholdelse og pålidelige leverandører"
     ],
-    "ownerCta": "Ansøg nu",
+    "ownerCta": "Ansøg som partner",
     "ownerWhatsapp": "Skriv til os på WhatsApp",
-    "ownerWhatsappMessage": "Hej Urban Elephant, jeg ejer en lejlighed i {property} og vil gerne høre mere om at blive en del af jer."
+    "ownerWhatsappMessage": "Hej Urban Elephant, jeg ejer en lejlighed i {property} og vil gerne høre mere om at blive en del af jer.",
+    "ownerIncomeHeading": "Vi deler hele vores indtægt med vores partnere.",
+    "ownerIncomeBody": "Ikke kun sengen. Ture, transfers, gebyrer for tidlig check-in og hvert ekstra, en gæst bestiller hos os: Du får del i det hele. De fleste administratorer deler værelsesprisen. Vi deler alt."
   },
   "tours": {
     "title": "Ture & oplevelser",

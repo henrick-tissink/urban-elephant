@@ -317,19 +317,21 @@
     "finalCtaBodyOpening": "Besprekings maak binnekort oop. Stuur vir ons 'n boodskap op WhatsApp en ons laat jou weet sodra dit gebeur.",
     "launchBadge": "Splinternuut · Kamerfoto's kom binnekort",
     "ownerEyebrow": "Besit jy 'n woonstel by {name}?",
-    "ownerHeading": "Wees een van die eerstes om by Urban Elephant by {name} aan te sluit.",
-    "ownerLead": "{name} is splinternuut, en ons nooi eienaars in die gebou om hul woonstelle by die Urban Elephant-familie te voeg. Dit werk soos 16 On Bree: ons rig jou woonstel in en neem foto's, vul die kalender, verwelkom elke gas en hou dit silwerskoon. Jy besit dit; ons sorg vir die res.",
-    "ownerListIntro": "Wat ons vir jou hanteer:",
+    "ownerHeading": "Sluit aan by 'n vierster-hotel, nie 'n bestuursmaatskappy nie.",
+    "ownerLead": "Urban Elephant is 'n amptelik gegradeerde vierster-hotel in elke sin van die woord, en een van Kaapstad se hoogste aangeslane hotelhandelsmerke. Ons kies elke woonstel wat ons naam dra self, so om by ons aan te sluit is 'n voorreg, en by {name} verwelkom ons nou die gebou se eerste eienaars.",
+    "ownerListIntro": "Wat vennootskap beteken:",
     "ownerItems": [
-      "Inrigting, meubels en fotografie",
-      "Besprekings op elke kanaal, plus ons eie direkte gaste",
-      "'n Persoonlike verwelkoming en ons gasteprogram vir elke gas",
-      "Skoonmaak, instandhouding en betroubare diensverskaffers",
-      "Jou woonstel onder 'n gevestigde Kaapstadse hotelhandelsmerk"
+      "'n Deel van alles wat jou gaste spandeer, nie net die kamer nie",
+      "'n Vierster-hotelhandelsmerk en sy direkte gaste agter jou woonstel",
+      "Inrigting, meubels en professionele fotografie",
+      "Concierge, gasteverhoudinge en ons gasteprogram vir elke verblyf",
+      "Huishouding, instandhouding en betroubare diensverskaffers"
     ],
-    "ownerCta": "Doen aansoek",
+    "ownerCta": "Doen aansoek as vennoot",
     "ownerWhatsapp": "Gesels met ons op WhatsApp",
-    "ownerWhatsappMessage": "Hallo Urban Elephant, ek besit 'n woonstel by {property} en wil graag hoor hoe om aan te sluit."
+    "ownerWhatsappMessage": "Hallo Urban Elephant, ek besit 'n woonstel by {property} en wil graag hoor hoe om aan te sluit.",
+    "ownerIncomeHeading": "Ons deel al ons inkomste met ons vennote.",
+    "ownerIncomeBody": "Nie net die bed nie. Toere, vervoer, vroeë inboekfooie en elke ekstra wat 'n gas by ons bespreek: jy deel in alles. Die meeste bestuurders deel die kamertarief. Ons deel alles."
   },
   "tours": {
     "title": "Toere & Ervarings",

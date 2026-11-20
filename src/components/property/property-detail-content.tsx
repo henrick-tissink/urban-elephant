@@ -256,12 +256,21 @@ export function PropertyDetailContent({ property, faqs = [] }: PropertyDetailCon
                 <p className="text-[var(--color-brand-mid)] uppercase tracking-[0.3em] text-xs mb-4">
                   {t("ownerEyebrow", { name: property.name })}
                 </p>
-                <h2 className="text-3xl md:text-5xl lg:text-6xl font-light tracking-tight text-balance leading-[1.05]">
+                <h2 className="text-3xl md:text-5xl font-light tracking-tight text-balance leading-[1.05]">
                   {t("ownerHeading", { name: property.name })}
                 </h2>
                 <p className="text-white/75 text-base lg:text-lg leading-relaxed mt-6 max-w-xl">
                   {t("ownerLead", { name: property.name })}
                 </p>
+                {/* Niles, 20 Nov: the one thing that must stand out */}
+                <div className="mt-10 border-l-4 border-[var(--color-brand-anchor)] pl-6">
+                  <p className="text-2xl md:text-3xl lg:text-4xl font-light tracking-tight text-balance leading-tight">
+                    {t("ownerIncomeHeading")}
+                  </p>
+                  <p className="text-white/75 text-base lg:text-lg leading-relaxed mt-4 max-w-xl">
+                    {t("ownerIncomeBody")}
+                  </p>
+                </div>
                 <div className="mt-8 flex flex-wrap items-center gap-3">
                   <Button variant="primary" size="lg" asChild>
                     <Link href="/property-application#apply">

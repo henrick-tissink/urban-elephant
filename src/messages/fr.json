@@ -317,19 +317,21 @@
     "finalCtaBodyOpening": "Les réservations ouvrent bientôt. Écrivez-nous sur WhatsApp et nous vous préviendrons dès qu'elles seront ouvertes.",
     "launchBadge": "Tout nouveau · Photos des chambres bientôt",
     "ownerEyebrow": "Propriétaire d'un appartement au {name} ?",
-    "ownerHeading": "Soyez parmi les premiers à rejoindre Urban Elephant au {name}.",
-    "ownerLead": "Le {name} est tout neuf, et nous invitons les propriétaires de l'immeuble à confier leur appartement à la famille Urban Elephant. Tout fonctionne comme au 16 On Bree : nous aménageons et photographions votre appartement, remplissons le calendrier, accueillons chaque client et veillons à ce qu'il soit impeccable. Il vous appartient ; nous nous occupons du reste.",
-    "ownerListIntro": "Ce que nous prenons en charge :",
+    "ownerHeading": "Rejoignez un hôtel quatre étoiles, pas une société de gestion.",
+    "ownerLead": "Urban Elephant est un hôtel officiellement classé quatre étoiles, dans tous les sens du terme, et l'une des marques hôtelières les mieux classées du Cap. Nous choisissons nous-mêmes chaque appartement qui porte notre nom : nous rejoindre est un privilège, et au {name} nous accueillons aujourd'hui les premiers propriétaires de l'immeuble.",
+    "ownerListIntro": "Ce que signifie notre partenariat :",
     "ownerItems": [
-      "Décoration, ameublement et photographie",
-      "Réservations sur tous les canaux, plus nos propres clients directs",
-      "Un accueil personnalisé et notre application pour chaque client",
-      "Ménage, entretien et prestataires de confiance",
-      "Votre appartement sous une marque hôtelière reconnue au Cap"
+      "Une part de tout ce que dépensent vos clients, pas seulement la chambre",
+      "Une marque hôtelière quatre étoiles et ses clients directs derrière votre appartement",
+      "Décoration, ameublement et photographie professionnelle",
+      "Conciergerie, relations clients et notre application pour chaque séjour",
+      "Ménage, entretien et prestataires de confiance"
     ],
-    "ownerCta": "Postuler",
+    "ownerCta": "Devenir partenaire",
     "ownerWhatsapp": "Écrivez-nous sur WhatsApp",
-    "ownerWhatsappMessage": "Bonjour Urban Elephant, je suis propriétaire d'un appartement au {property} et j'aimerais en savoir plus pour vous rejoindre."
+    "ownerWhatsappMessage": "Bonjour Urban Elephant, je suis propriétaire d'un appartement au {property} et j'aimerais en savoir plus pour vous rejoindre.",
+    "ownerIncomeHeading": "Nous partageons tous nos revenus avec nos partenaires.",
+    "ownerIncomeBody": "Pas seulement la chambre. Excursions, transferts, frais d'arrivée anticipée et chaque extra réservé chez nous : vous en recevez votre part. La plupart des gestionnaires partagent le prix de la chambre. Nous partageons tout."
   },
   "tours": {
     "title": "Excursions & Expériences",
