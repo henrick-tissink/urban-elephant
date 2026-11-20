@@ -91,6 +91,10 @@ export interface Property {
   };
   /** Book Direct buttons in the hero and a closing call to action after the gallery. */
   bookingCtas?: boolean;
+  /** Brand new, no room photos yet: a "brand new, photos coming soon" badge in the hero. */
+  launch?: boolean;
+  /** A large section near the top inviting owners in the building to join Urban Elephant. */
+  ownerInvite?: boolean;
   /** Show the Urban Elephant guest app section. */
   guestApp?: boolean;
   /** Property-specific FAQs, used instead of the generated set. */

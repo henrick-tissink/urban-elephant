@@ -64,8 +64,8 @@
     "tagline": "URBAN ELEPHANT HOTELS · OFFICIELLEMENT CLASSÉ · LE CAP",
     "title": "Appart'hôtels de luxe 4 étoiles au Cap",
     "slipLine": "La marque qui vous le rend bien.",
-    "bestRate": "Pride Promise · 10 % de réduction",
-    "beatRate": "Réservez en direct et économisez 10 % avec notre Pride Promise.",
+    "bestRate": "Price Promise · 10 % de réduction",
+    "beatRate": "Réservez en direct et économisez 10 % avec notre Price Promise.",
     "pauseVideo": "Mettre la vidéo en pause",
     "playVideo": "Lire la vidéo",
     "muteVideo": "Couper le son",
@@ -96,7 +96,7 @@
     "subtitle": "Quatre appart'hôtels officiellement classés au Cap. Choisissez où vous souhaitez séjourner et nous vous emmenons directement vers sa page de réservation.",
     "cardCta": "Réserver celui-ci",
     "close": "Fermer",
-    "prideNote": "Pride Promise : vous économisez 10 % en réservant en direct avec nous.",
+    "prideNote": "Price Promise : vous économisez 10 % en réservant en direct avec nous.",
     "hotlinePrompt": "Vous préférez qu'un humain s'en charge ?"
   },
   "rescue": {
@@ -172,7 +172,7 @@
     "gradedCertLabel": "Voir le certificat",
     "managedTitle": "Géré par des professionnels",
     "managedDescription": "Systèmes de niveau hôtelier, soin mené par le propriétaire",
-    "directTitle": "Notre Pride Promise",
+    "directTitle": "Notre Price Promise",
     "directDescription": "10 % de réduction, uniquement en direct"
   },
   "whyBookDirect": {
@@ -181,7 +181,7 @@
     "intro": "Réserver en direct avec Urban Elephant, c'est un meilleur tarif, une vraie personne au bout du fil, et les petits plus que les sites de réservation hôtelière ne peuvent pas transmettre.",
     "items": {
       "rates": {
-        "title": "Notre Pride Promise",
+        "title": "Notre Price Promise",
         "description": "10 % de réduction sur chaque tarif, à chaque fois que vous réservez en direct avec nous. Sans code, sans condition."
       },
       "offers": {
@@ -256,7 +256,7 @@
     "faqMore": "D'autres questions ? Consultez la <faq>FAQ complète</faq> ou écrivez à <wa>WhatsApp Guest Relations</wa>.",
     "galleryEyebrow": "Galerie",
     "galleryHeading": "Plus de vues.",
-    "bookDirectGuarantee": "Pride Promise · 10 % en direct",
+    "bookDirectGuarantee": "Price Promise · 10 % en direct",
     "onBree": {
       "name": "Urban Elephant on Bree",
       "tagline": "16 On Bree",
@@ -281,7 +281,7 @@
       "description": "Découvrez The Rose : la dernière merveille d'Urban Elephant au 117 Strand Street, au Cap.",
       "body": "De la Montagne de la Table à Lion's Head, du coloré Bo-Kaap à l'immensité de l'Atlantique, le panorama à 360 degrés est véritablement exceptionnel. Un café au lever du soleil ou des vues au coucher du soleil ? Oui, volontiers."
     },
-    "pridePromiseNote": "Pride Promise : 10 % de réduction en réservant en direct",
+    "pridePromiseNote": "Price Promise : 10 % de réduction en réservant en direct",
     "bookShort": "Réserver",
     "bookDirect": "Réserver en direct",
     "exploreApartments": "Découvrir les appartements",
@@ -313,8 +313,23 @@
     ],
     "guestAppCta": "Découvrir notre application",
     "finalCtaHeading": "Faites de {name} votre adresse au Cap.",
-    "finalCtaBody": "Réservez en direct auprès d'Urban Elephant : le Pride Promise vous offre 10% de réduction.",
-    "finalCtaBodyOpening": "Les réservations ouvrent bientôt. Écrivez-nous sur WhatsApp et nous vous préviendrons dès qu'elles seront ouvertes."
+    "finalCtaBody": "Réservez en direct auprès d'Urban Elephant : le Price Promise vous offre 10% de réduction.",
+    "finalCtaBodyOpening": "Les réservations ouvrent bientôt. Écrivez-nous sur WhatsApp et nous vous préviendrons dès qu'elles seront ouvertes.",
+    "launchBadge": "Tout nouveau · Photos des chambres bientôt",
+    "ownerEyebrow": "Propriétaire d'un appartement au {name} ?",
+    "ownerHeading": "Soyez parmi les premiers à rejoindre Urban Elephant au {name}.",
+    "ownerLead": "Le {name} est tout neuf, et nous invitons les propriétaires de l'immeuble à confier leur appartement à la famille Urban Elephant. Tout fonctionne comme au 16 On Bree : nous aménageons et photographions votre appartement, remplissons le calendrier, accueillons chaque client et veillons à ce qu'il soit impeccable. Il vous appartient ; nous nous occupons du reste.",
+    "ownerListIntro": "Ce que nous prenons en charge :",
+    "ownerItems": [
+      "Décoration, ameublement et photographie",
+      "Réservations sur tous les canaux, plus nos propres clients directs",
+      "Un accueil personnalisé et notre application pour chaque client",
+      "Ménage, entretien et prestataires de confiance",
+      "Votre appartement sous une marque hôtelière reconnue au Cap"
+    ],
+    "ownerCta": "Postuler",
+    "ownerWhatsapp": "Écrivez-nous sur WhatsApp",
+    "ownerWhatsappMessage": "Bonjour Urban Elephant, je suis propriétaire d'un appartement au {property} et j'aimerais en savoir plus pour vous rejoindre."
   },
   "tours": {
     "title": "Excursions & Expériences",
@@ -634,7 +649,7 @@
           },
           "checkOut": {
             "q": "À quelle heure est le départ ?",
-            "a": "Le départ se fait à 10h30. Un départ tardif peut être organisé sous réserve de disponibilité."
+            "a": "Le départ se fait à 10h00. Un départ tardif peut être organisé sous réserve de disponibilité."
           },
           "reception": {
             "q": "Avez-vous une réception ?",

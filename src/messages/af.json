@@ -64,8 +64,8 @@
     "tagline": "URBAN ELEPHANT HOTELS · AMPTELIK GEGRADEER · KAAPSTAD",
     "title": "Luukse 4-Ster Woonstelhotelle in Kaapstad",
     "slipLine": "Die handelsmerk wat jou terugliefhet.",
-    "bestRate": "Pride Promise · 10% afslag",
-    "beatRate": "Bespreek direk en spaar 10% met ons Pride Promise.",
+    "bestRate": "Price Promise · 10% afslag",
+    "beatRate": "Bespreek direk en spaar 10% met ons Price Promise.",
     "pauseVideo": "Onderbreek video",
     "playVideo": "Speel video",
     "muteVideo": "Demp video",
@@ -96,7 +96,7 @@
     "subtitle": "Vier amptelik gegradeerde woonstelhotelle in Kaapstad. Kies waar jy wil bly en ons neem jou direk na sy besprekingsblad.",
     "cardCta": "Bespreek hierdie een",
     "close": "Sluit",
-    "prideNote": "Pride Promise: jy spaar 10% deur direk by ons te bespreek.",
+    "prideNote": "Price Promise: jy spaar 10% deur direk by ons te bespreek.",
     "hotlinePrompt": "Verkies jy dat 'n mens dit doen?"
   },
   "rescue": {
@@ -172,7 +172,7 @@
     "gradedCertLabel": "Bekyk sertifikaat",
     "managedTitle": "Professioneel Bestuur",
     "managedDescription": "Hotel-gehalte stelsels, eienaar-gelei sorg",
-    "directTitle": "Ons Pride Promise",
+    "directTitle": "Ons Price Promise",
     "directDescription": "10% afslag, net wanneer jy direk bespreek"
   },
   "whyBookDirect": {
@@ -181,7 +181,7 @@
     "intro": "Bespreek direk by Urban Elephant vir 'n beter tarief, 'n regte mens aan die lyn, en die klein ekstras wat hotelbesprekingswebwerwe nie kan deurgee nie.",
     "items": {
       "rates": {
-        "title": "Ons Pride Promise",
+        "title": "Ons Price Promise",
         "description": "10% afslag op elke tarief, elke keer wat jy direk by ons bespreek. Geen kodes, geen kleinletters nie."
       },
       "offers": {
@@ -256,7 +256,7 @@
     "faqMore": "Meer vrae? Sien die <faq>volledige Vrae</faq> of <wa>WhatsApp Guest Relations</wa>.",
     "galleryEyebrow": "Galery",
     "galleryHeading": "Meer uitsigte.",
-    "bookDirectGuarantee": "Pride Promise · 10% afslag direk",
+    "bookDirectGuarantee": "Price Promise · 10% afslag direk",
     "onBree": {
       "name": "Urban Elephant on Bree",
       "tagline": "16 On Bree",
@@ -281,7 +281,7 @@
       "description": "Ontmoet The Rose: Urban Elephant se nuutste blikvanger by 117 Strand Straat, Kaapstad.",
       "body": "Van Tafelberg tot Leeukop, die kleurvolle Bo-Kaap tot die eindelose Atlantiese Oseaan, die 360-grade toneel is ernstig volgende vlak. Sonopkoms koffie of sonsondergang uitsigte? Ja, asseblief."
     },
-    "pridePromiseNote": "Pride Promise: 10% afslag wanneer jy direk bespreek",
+    "pridePromiseNote": "Price Promise: 10% afslag wanneer jy direk bespreek",
     "bookShort": "Bespreek",
     "bookDirect": "Bespreek Direk",
     "exploreApartments": "Verken Woonstelle",
@@ -313,8 +313,23 @@
     ],
     "guestAppCta": "Ontdek Ons Gaste-app",
     "finalCtaHeading": "Maak {name} jou Kaapstadse adres.",
-    "finalCtaBody": "Bespreek direk by Urban Elephant en die Pride Promise gee jou 10% afslag.",
-    "finalCtaBodyOpening": "Besprekings maak binnekort oop. Stuur vir ons 'n boodskap op WhatsApp en ons laat jou weet sodra dit gebeur."
+    "finalCtaBody": "Bespreek direk by Urban Elephant en die Price Promise gee jou 10% afslag.",
+    "finalCtaBodyOpening": "Besprekings maak binnekort oop. Stuur vir ons 'n boodskap op WhatsApp en ons laat jou weet sodra dit gebeur.",
+    "launchBadge": "Splinternuut · Kamerfoto's kom binnekort",
+    "ownerEyebrow": "Besit jy 'n woonstel by {name}?",
+    "ownerHeading": "Wees een van die eerstes om by Urban Elephant by {name} aan te sluit.",
+    "ownerLead": "{name} is splinternuut, en ons nooi eienaars in die gebou om hul woonstelle by die Urban Elephant-familie te voeg. Dit werk soos 16 On Bree: ons rig jou woonstel in en neem foto's, vul die kalender, verwelkom elke gas en hou dit silwerskoon. Jy besit dit; ons sorg vir die res.",
+    "ownerListIntro": "Wat ons vir jou hanteer:",
+    "ownerItems": [
+      "Inrigting, meubels en fotografie",
+      "Besprekings op elke kanaal, plus ons eie direkte gaste",
+      "'n Persoonlike verwelkoming en ons gasteprogram vir elke gas",
+      "Skoonmaak, instandhouding en betroubare diensverskaffers",
+      "Jou woonstel onder 'n gevestigde Kaapstadse hotelhandelsmerk"
+    ],
+    "ownerCta": "Doen aansoek",
+    "ownerWhatsapp": "Gesels met ons op WhatsApp",
+    "ownerWhatsappMessage": "Hallo Urban Elephant, ek besit 'n woonstel by {property} en wil graag hoor hoe om aan te sluit."
   },
   "tours": {
     "title": "Toere & Ervarings",
@@ -634,7 +649,7 @@
           },
           "checkOut": {
             "q": "Hoe laat is uitklok?",
-            "a": "Uitklok is om 10h30. Laat uitklok kan gereël word, onderhewig aan beskikbaarheid."
+            "a": "Uitklok is om 10h00. Laat uitklok kan gereël word, onderhewig aan beskikbaarheid."
           },
           "reception": {
             "q": "Het julle 'n ontvangs?",

@@ -64,8 +64,8 @@
     "tagline": "URBAN ELEPHANT HOTELS · OFFICIALLY GRADED · CAPE TOWN",
     "title": "Luxury 4-Star Apartment Hotels in Cape Town",
     "slipLine": "The brand that loves you back.",
-    "bestRate": "Pride Promise · 10% off",
-    "beatRate": "Book direct and save 10% with our Pride Promise.",
+    "bestRate": "Price Promise · 10% off",
+    "beatRate": "Book direct and save 10% with our Price Promise.",
     "pauseVideo": "Pause video",
     "playVideo": "Play video",
     "muteVideo": "Mute video",
@@ -96,7 +96,7 @@
     "subtitle": "Four officially graded apartment hotels in Cape Town. Choose where you'd like to stay and we'll take you straight to its booking page.",
     "cardCta": "Book this one",
     "close": "Close",
-    "prideNote": "Pride Promise: you're saving 10% by booking direct with us.",
+    "prideNote": "Price Promise: you're saving 10% by booking direct with us.",
     "hotlinePrompt": "Rather have a human do it?"
   },
   "rescue": {
@@ -172,7 +172,7 @@
     "gradedCertLabel": "View certificate",
     "managedTitle": "Professionally Managed",
     "managedDescription": "Hotel-grade systems, owner-led care",
-    "directTitle": "The Pride Promise",
+    "directTitle": "The Price Promise",
     "directDescription": "10% off, only when you book direct"
   },
   "whyBookDirect": {
@@ -181,7 +181,7 @@
     "intro": "Booking direct with Urban Elephant means a better rate, a real person on the line, and the small extras hotel booking sites can't pass through.",
     "items": {
       "rates": {
-        "title": "The Pride Promise",
+        "title": "The Price Promise",
         "description": "10% off every rate, every time you book direct with us. No codes, no catch."
       },
       "offers": {
@@ -256,7 +256,7 @@
     "faqMore": "More questions? See the <faq>full FAQ</faq> or <wa>WhatsApp Guest Relations</wa>.",
     "galleryEyebrow": "Gallery",
     "galleryHeading": "More views.",
-    "bookDirectGuarantee": "Pride Promise · 10% off direct",
+    "bookDirectGuarantee": "Price Promise · 10% off direct",
     "onBree": {
       "name": "Urban Elephant on Bree",
       "tagline": "16 On Bree",
@@ -281,7 +281,7 @@
       "description": "Meet The Rose: Urban Elephant's latest showstopper at 117 Strand Street, Cape Town.",
       "body": "From Table Mountain to Lion's Head, the colourful Bo-Kaap to the endless Atlantic, the 360 degree scenery is seriously next level. Sunrise coffee or sunset views? Yes, please."
     },
-    "pridePromiseNote": "Pride Promise: 10% off when you book direct",
+    "pridePromiseNote": "Price Promise: 10% off when you book direct",
     "bookShort": "Book",
     "bookDirect": "Book Direct",
     "exploreApartments": "Explore Apartments",
@@ -313,8 +313,23 @@
     ],
     "guestAppCta": "Discover Our Guest App",
     "finalCtaHeading": "Make {name} your Cape Town address.",
-    "finalCtaBody": "Book direct with Urban Elephant and the Pride Promise gives you 10% off.",
-    "finalCtaBodyOpening": "Bookings open soon. Message us on WhatsApp and we'll let you know the moment they do."
+    "finalCtaBody": "Book direct with Urban Elephant and the Price Promise gives you 10% off.",
+    "finalCtaBodyOpening": "Bookings open soon. Message us on WhatsApp and we'll let you know the moment they do.",
+    "launchBadge": "Brand new · Room photos coming soon",
+    "ownerEyebrow": "Own an apartment at {name}?",
+    "ownerHeading": "Be one of the first to join Urban Elephant at {name}.",
+    "ownerLead": "{name} is brand new, and we're inviting owners in the building to bring their apartments into the Urban Elephant family. It runs the way 16 On Bree does: we style and photograph your apartment, fill the calendar, welcome every guest and keep it spotless. You own it; we take care of the rest.",
+    "ownerListIntro": "What we handle for you:",
+    "ownerItems": [
+      "Styling, furnishing and photography",
+      "Bookings on every channel, plus our own direct guests",
+      "A personal welcome and our guest app for every guest",
+      "Cleaning, upkeep and trusted service providers",
+      "Your apartment under an established Cape Town hotel brand"
+    ],
+    "ownerCta": "Apply to join",
+    "ownerWhatsapp": "Talk to us on WhatsApp",
+    "ownerWhatsappMessage": "Hi Urban Elephant, I own an apartment at {property} and I'd like to hear about joining."
   },
   "tours": {
     "title": "Tours & Experiences",
@@ -634,7 +649,7 @@
           },
           "checkOut": {
             "q": "What time is check-out?",
-            "a": "Check-out is at 10h30. Late check-out may be arranged subject to availability."
+            "a": "Check-out is at 10h00. Late check-out may be arranged subject to availability."
           },
           "reception": {
             "q": "Do you have a reception?",

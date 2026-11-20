@@ -277,7 +277,7 @@ export function hotelSchema(property: Property, locale: Locale) {
     parentOrganization: { "@id": ORG_ID },
     isAcceptingReservations: Boolean(property.bookingUrl),
     checkinTime: property.checkIn ?? "15:00",
-    checkoutTime: property.checkOut ?? "10:30",
+    checkoutTime: property.checkOut ?? "10:00",
     smokingAllowed: false,
     currenciesAccepted: "ZAR",
     paymentAccepted: "Credit Card, EFT",

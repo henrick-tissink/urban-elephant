@@ -64,8 +64,8 @@
     "tagline": "URBAN ELEPHANT HOTELS · OFFIZIELL EINGESTUFT · KAPSTADT",
     "title": "Luxuriöse 4-Sterne-Apartmenthotels in Kapstadt",
     "slipLine": "Die Marke, die Sie zurückliebt.",
-    "bestRate": "Pride Promise · 10 % Rabatt",
-    "beatRate": "Direkt buchen und mit unserem Pride Promise 10 % sparen.",
+    "bestRate": "Price Promise · 10 % Rabatt",
+    "beatRate": "Direkt buchen und mit unserem Price Promise 10 % sparen.",
     "pauseVideo": "Video anhalten",
     "playVideo": "Video abspielen",
     "muteVideo": "Video stummschalten",
@@ -96,7 +96,7 @@
     "subtitle": "Vier offiziell eingestufte Apartmenthotels in Kapstadt. Wählen Sie, wo Sie übernachten möchten, und wir bringen Sie direkt zur Buchungsseite.",
     "cardCta": "Dieses hier buchen",
     "close": "Schließen",
-    "prideNote": "Pride Promise: Sie sparen 10 %, weil Sie direkt bei uns buchen.",
+    "prideNote": "Price Promise: Sie sparen 10 %, weil Sie direkt bei uns buchen.",
     "hotlinePrompt": "Lieber von einem Menschen buchen lassen?"
   },
   "rescue": {
@@ -172,7 +172,7 @@
     "gradedCertLabel": "Zertifikat ansehen",
     "managedTitle": "Professionell verwaltet",
     "managedDescription": "Systeme auf Hotelniveau, eigentümergeführte Betreuung",
-    "directTitle": "Unser Pride Promise",
+    "directTitle": "Unser Price Promise",
     "directDescription": "10 % Rabatt, nur bei Direktbuchung"
   },
   "whyBookDirect": {
@@ -181,7 +181,7 @@
     "intro": "Direkt bei Urban Elephant zu buchen bedeutet einen besseren Preis, einen echten Menschen am Telefon und die kleinen Extras, die Hotelbuchungsportale nicht weitergeben können.",
     "items": {
       "rates": {
-        "title": "Unser Pride Promise",
+        "title": "Unser Price Promise",
         "description": "10 % Rabatt auf jeden Preis, jedes Mal, wenn Sie direkt bei uns buchen. Keine Codes, kein Kleingedrucktes."
       },
       "offers": {
@@ -256,7 +256,7 @@
     "faqMore": "Weitere Fragen? Sehen Sie die <faq>vollständigen FAQ</faq> oder schreiben Sie <wa>WhatsApp Guest Relations</wa>.",
     "galleryEyebrow": "Galerie",
     "galleryHeading": "Mehr Ansichten.",
-    "bookDirectGuarantee": "Pride Promise · 10 % Rabatt direkt",
+    "bookDirectGuarantee": "Price Promise · 10 % Rabatt direkt",
     "onBree": {
       "name": "Urban Elephant on Bree",
       "tagline": "16 On Bree",
@@ -281,7 +281,7 @@
       "description": "Lernen Sie The Rose kennen: Urban Elephants neuestes Highlight in der 117 Strand Street, Kapstadt.",
       "body": "Vom Tafelberg bis zum Lion's Head, vom farbenfrohen Bo-Kaap bis zum endlosen Atlantik: Die 360-Grad-Kulisse ist wirklich auf einem ganz neuen Niveau. Kaffee bei Sonnenaufgang oder Ausblicke bei Sonnenuntergang? Ja, bitte."
     },
-    "pridePromiseNote": "Pride Promise: 10 % Rabatt bei Direktbuchung",
+    "pridePromiseNote": "Price Promise: 10 % Rabatt bei Direktbuchung",
     "bookShort": "Buchen",
     "bookDirect": "Direkt buchen",
     "exploreApartments": "Apartments entdecken",
@@ -313,8 +313,23 @@
     ],
     "guestAppCta": "Unsere Gäste-App entdecken",
     "finalCtaHeading": "Machen Sie {name} zu Ihrer Adresse in Kapstadt.",
-    "finalCtaBody": "Buchen Sie direkt bei Urban Elephant: Mit dem Pride Promise erhalten Sie 10% Rabatt.",
-    "finalCtaBodyOpening": "Buchungen sind bald möglich. Schreiben Sie uns auf WhatsApp, und wir melden uns, sobald es so weit ist."
+    "finalCtaBody": "Buchen Sie direkt bei Urban Elephant: Mit dem Price Promise erhalten Sie 10% Rabatt.",
+    "finalCtaBodyOpening": "Buchungen sind bald möglich. Schreiben Sie uns auf WhatsApp, und wir melden uns, sobald es so weit ist.",
+    "launchBadge": "Ganz neu · Zimmerfotos folgen in Kürze",
+    "ownerEyebrow": "Sie besitzen ein Apartment im {name}?",
+    "ownerHeading": "Gehören Sie zu den Ersten, die mit Urban Elephant im {name} starten.",
+    "ownerLead": "Das {name} ist ganz neu, und wir laden die Eigentümer im Haus ein, ihre Apartments in die Urban-Elephant-Familie zu bringen. Es läuft wie im 16 On Bree: Wir gestalten und fotografieren Ihr Apartment, füllen den Kalender, begrüßen jeden Gast und halten alles makellos. Es gehört Ihnen; um den Rest kümmern wir uns.",
+    "ownerListIntro": "Was wir für Sie übernehmen:",
+    "ownerItems": [
+      "Einrichtung, Ausstattung und Fotografie",
+      "Buchungen über alle Kanäle, dazu unsere eigenen Direktgäste",
+      "Ein persönlicher Empfang und unsere Gäste-App für jeden Gast",
+      "Reinigung, Instandhaltung und verlässliche Dienstleister",
+      "Ihr Apartment unter einer etablierten Hotelmarke in Kapstadt"
+    ],
+    "ownerCta": "Jetzt bewerben",
+    "ownerWhatsapp": "Schreiben Sie uns auf WhatsApp",
+    "ownerWhatsappMessage": "Hallo Urban Elephant, ich besitze ein Apartment im {property} und möchte mehr über eine Partnerschaft erfahren."
   },
   "tours": {
     "title": "Touren & Erlebnisse",
@@ -634,7 +649,7 @@
           },
           "checkOut": {
             "q": "Wann ist Check-out?",
-            "a": "Check-out ist um 10h30. Ein späterer Check-out kann je nach Verfügbarkeit arrangiert werden."
+            "a": "Check-out ist um 10h00. Ein späterer Check-out kann je nach Verfügbarkeit arrangiert werden."
           },
           "reception": {
             "q": "Haben Sie eine Rezeption?",

@@ -123,6 +123,7 @@ const AMENITY_I18N: Record<string, { af: string; de: string; fr: string; da: str
   "Restaurant Recommendations": { af: "Restaurant-aanbevelings", de: "Restaurantempfehlungen", fr: "Recommandations de restaurants", da: "Restaurantanbefalinger" },
   "Exclusive Local Offers": { af: "Eksklusiewe Plaaslike Aanbiedinge", de: "Exklusive lokale Angebote", fr: "Offres locales exclusives", da: "Eksklusive lokale tilbud" },
   "Guest Support & Assistance": { af: "Gasteondersteuning & Hulp", de: "Gästeservice & Unterstützung", fr: "Assistance aux clients", da: "Gæstesupport og hjælp" },
+  "Private Balcony": { af: "Privaat Balkon", de: "Privater Balkon", fr: "Balcon privé", da: "Privat altan" },
 };
 
 const amenities = (names: string[]) =>
@@ -489,6 +490,8 @@ export const allProperties: Property[] = [
     shortLocation: "Cape Town City Centre",
     name: "The Landings",
     unlisted: true,
+    launch: true,
+    ownerInvite: true,
     headline: {
       en: "Your Cape Town. Your Neighbourhood.",
       af: "Jou Kaapstad. Jou Buurt.",
@@ -507,6 +510,7 @@ export const allProperties: Property[] = [
       en: [
         "Welcome to The Landings, the newest addition to Urban Elephant Hotels & Tours, perfectly positioned on Pepper Street in the heart of Cape Town.",
         "Beautifully designed city apartments meet thoughtful hospitality, giving guests the freedom of their own space with the reassurance of an established hotel brand.",
+        "Think of it as a little sister to 16 On Bree: the same Urban Elephant apartments and the same service, and every apartment has its own balcony.",
         "From morning coffees and leisurely rooftop afternoons to evenings discovering our favourite neighbourhood restaurants, The Landings puts guests at the centre of it all.",
         "Here, you're not simply visiting Cape Town. You're part of the neighbourhood.",
         "A fresh new address. A familiar Urban Elephant welcome.",
@@ -514,6 +518,7 @@ export const allProperties: Property[] = [
       af: [
         "Welkom by The Landings, die nuutste toevoeging tot Urban Elephant Hotels & Tours, perfek geleë in Pepper Street in die hart van Kaapstad.",
         "Pragtig ontwerpte stadswoonstelle ontmoet deurdagte gasvryheid, wat gaste die vryheid van hul eie ruimte gee met die gerusstelling van 'n gevestigde hotelhandelsmerk.",
+        "Dink daaraan as 'n klein sussie van 16 On Bree: dieselfde Urban Elephant-woonstelle en dieselfde diens, en elke woonstel het sy eie balkon.",
         "Van oggendkoffie en rustige middae op die dak tot aande waarin jy ons gunsteling-restaurante in die buurt ontdek: The Landings plaas gaste in die middel van dit alles.",
         "Hier besoek jy nie net Kaapstad nie. Jy is deel van die buurt.",
         "'n Vars nuwe adres. 'n Bekende Urban Elephant-verwelkoming.",
@@ -521,6 +526,7 @@ export const allProperties: Property[] = [
       de: [
         "Willkommen im The Landings, dem neuesten Haus von Urban Elephant Hotels & Tours, perfekt gelegen in der Pepper Street im Herzen von Kapstadt.",
         "Wunderschön gestaltete Stadtapartments treffen auf aufmerksame Gastfreundschaft: die Freiheit eines eigenen Zuhauses mit der Sicherheit einer etablierten Hotelmarke.",
+        "Man könnte sagen, die kleine Schwester des 16 On Bree: dieselben Urban-Elephant-Apartments, derselbe Service, und jedes Apartment hat einen eigenen Balkon.",
         "Vom Morgenkaffee über entspannte Nachmittage auf dem Dach bis zu Abenden in unseren Lieblingsrestaurants der Nachbarschaft: Im The Landings sind Sie mittendrin.",
         "Hier besuchen Sie Kapstadt nicht einfach. Sie werden Teil der Nachbarschaft.",
         "Eine frische neue Adresse. Ein vertrautes Urban-Elephant-Willkommen.",
@@ -528,6 +534,7 @@ export const allProperties: Property[] = [
       fr: [
         "Bienvenue au The Landings, la toute dernière adresse d'Urban Elephant Hotels & Tours, idéalement située sur Pepper Street, au cœur du Cap.",
         "Des appartements urbains magnifiquement conçus et une hospitalité attentionnée : la liberté d'un espace à soi, avec l'assurance d'une marque hôtelière reconnue.",
+        "Voyez-le comme la petite sœur du 16 On Bree : les mêmes appartements Urban Elephant, le même service, et chaque appartement a son propre balcon.",
         "Du café du matin aux après-midis tranquilles sur le toit, jusqu'aux soirées dans nos restaurants préférés du quartier, The Landings vous place au centre de tout.",
         "Ici, vous ne visitez pas simplement Le Cap. Vous faites partie du quartier.",
         "Une nouvelle adresse. L'accueil Urban Elephant que vous connaissez.",
@@ -535,6 +542,7 @@ export const allProperties: Property[] = [
       da: [
         "Velkommen til The Landings, den nyeste tilføjelse til Urban Elephant Hotels & Tours, perfekt placeret på Pepper Street i hjertet af Cape Town.",
         "Smukt indrettede bylejligheder møder omtænksom gæstfrihed: friheden ved dit eget sted med trygheden fra et etableret hotelbrand.",
+        "Tænk på det som en lillesøster til 16 On Bree: de samme Urban Elephant-lejligheder, den samme service, og hver lejlighed har sin egen altan.",
         "Fra morgenkaffen og dovne eftermiddage på taget til aftener i vores yndlingsrestauranter i kvarteret: The Landings sætter dig midt i det hele.",
         "Her besøger du ikke bare Cape Town. Du er en del af kvarteret.",
         "En frisk ny adresse. En velkendt Urban Elephant-velkomst.",
@@ -567,7 +575,22 @@ export const allProperties: Property[] = [
     gradingPending: true,
     checkIn: "15:00",
     checkOut: "10:00",
+    // Niles, 20 Nov: "a mini Bree, has all the same things" plus a balcony,
+    // no view. Bree's in-apartment list; its rooftop bar and paid parking
+    // belong to 16 On Bree's building, so they're left off.
     amenities: amenities([
+      "Private Balcony",
+      "Daily Housekeeping",
+      "Airconditioning",
+      "Free Fast Wifi",
+      "Smart TV",
+      "Nespresso Machine",
+      "Washing Machine",
+      "Dishwasher",
+      "Hairdryer",
+      "Robes & Slippers",
+      "Baby Cots, Walkers & Car Seats",
+      "Self Catering Welcome Starter Pack",
       "Rooftop Swimming Pool",
       "Communal Outdoor Relaxation Areas",
       "Outdoor Entertainment & Braai Facilities",
@@ -718,11 +741,11 @@ export const allProperties: Property[] = [
           da: "Kan jeg booke direkte hos Urban Elephant?",
         },
         a: {
-          en: "Absolutely. Book directly through Urban Elephant and enjoy our Pride Promise, offering 10% off direct bookings.",
-          af: "Beslis. Bespreek direk by Urban Elephant en geniet ons Pride Promise: 10% afslag op direkte besprekings.",
-          de: "Selbstverständlich. Buchen Sie direkt bei Urban Elephant und profitieren Sie von unserem Pride Promise: 10% Rabatt auf Direktbuchungen.",
-          fr: "Bien sûr. Réservez directement auprès d'Urban Elephant et profitez de notre Pride Promise : 10% de réduction sur les réservations directes.",
-          da: "Absolut. Book direkte hos Urban Elephant og få vores Pride Promise: 10% rabat på direkte bookinger.",
+          en: "Absolutely. Book directly through Urban Elephant and enjoy our Price Promise, offering 10% off direct bookings.",
+          af: "Beslis. Bespreek direk by Urban Elephant en geniet ons Price Promise: 10% afslag op direkte besprekings.",
+          de: "Selbstverständlich. Buchen Sie direkt bei Urban Elephant und profitieren Sie von unserem Price Promise: 10% Rabatt auf Direktbuchungen.",
+          fr: "Bien sûr. Réservez directement auprès d'Urban Elephant et profitez de notre Price Promise : 10% de réduction sur les réservations directes.",
+          da: "Absolut. Book direkte hos Urban Elephant og få vores Price Promise: 10% rabat på direkte bookinger.",
         },
       },
     ],

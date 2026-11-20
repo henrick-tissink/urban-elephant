@@ -220,11 +220,11 @@ export function propertyFaqs(property: Property): FaqEntry[] {
       da: `Hvornår er check-in og check-ud på ${property.name}?`,
     },
     a: {
-      en: `Check-in is from 15h00 and check-out is at 10h30. Early check-in and late check-out can usually be arranged subject to availability. Message Karin on WhatsApp once your booking is confirmed.`,
-      af: `Inboek is vanaf 15h00 en uitboek is om 10h30. Vroeë inboek en laat uitboek kan gewoonlik gereël word, onderhewig aan beskikbaarheid. Stuur vir Karin 'n boodskap op WhatsApp sodra jou bespreking bevestig is.`,
-      de: `Check-in ist ab 15h00 und Check-out ist um 10h30. Früher Check-in und später Check-out können in der Regel je nach Verfügbarkeit arrangiert werden. Schreiben Sie Karin auf WhatsApp, sobald Ihre Buchung bestätigt ist.`,
-      fr: `L'arrivée se fait à partir de 15h00 et le départ à 10h30. Une arrivée anticipée et un départ tardif peuvent généralement être arrangés sous réserve de disponibilité. Contactez Karin sur WhatsApp une fois votre réservation confirmée.`,
-      da: `Check-in er fra 15h00, og check-ud er kl. 10h30. Tidligt check-in og sent check-ud kan normalt arrangeres efter tilgængelighed. Skriv til Karin på WhatsApp, når din booking er bekræftet.`,
+      en: `Check-in is from 15h00 and check-out is at 10h00. Early check-in and late check-out can usually be arranged subject to availability. Message Karin on WhatsApp once your booking is confirmed.`,
+      af: `Inboek is vanaf 15h00 en uitboek is om 10h00. Vroeë inboek en laat uitboek kan gewoonlik gereël word, onderhewig aan beskikbaarheid. Stuur vir Karin 'n boodskap op WhatsApp sodra jou bespreking bevestig is.`,
+      de: `Check-in ist ab 15h00 und Check-out ist um 10h00. Früher Check-in und später Check-out können in der Regel je nach Verfügbarkeit arrangiert werden. Schreiben Sie Karin auf WhatsApp, sobald Ihre Buchung bestätigt ist.`,
+      fr: `L'arrivée se fait à partir de 15h00 et le départ à 10h00. Une arrivée anticipée et un départ tardif peuvent généralement être arrangés sous réserve de disponibilité. Contactez Karin sur WhatsApp une fois votre réservation confirmée.`,
+      da: `Check-in er fra 15h00, og check-ud er kl. 10h00. Tidligt check-in og sent check-ud kan normalt arrangeres efter tilgængelighed. Skriv til Karin på WhatsApp, når din booking er bekræftet.`,
     },
   });
 

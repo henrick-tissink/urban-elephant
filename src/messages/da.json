@@ -64,8 +64,8 @@
     "tagline": "URBAN ELEPHANT HOTELS · OFFICIELT KLASSIFICERET · CAPE TOWN",
     "title": "Luksus 4-stjernede lejlighedshoteller i Cape Town",
     "slipLine": "Mærket der elsker dig tilbage.",
-    "bestRate": "Pride Promise · 10% rabat",
-    "beatRate": "Book direkte og spar 10% med vores Pride Promise.",
+    "bestRate": "Price Promise · 10% rabat",
+    "beatRate": "Book direkte og spar 10% med vores Price Promise.",
     "pauseVideo": "Sæt video på pause",
     "playVideo": "Afspil video",
     "muteVideo": "Sluk for lyden",
@@ -96,7 +96,7 @@
     "subtitle": "Fire officielt klassificerede lejlighedshoteller i Cape Town. Vælg, hvor du gerne vil bo, så fører vi dig direkte til bookingsiden.",
     "cardCta": "Book denne",
     "close": "Luk",
-    "prideNote": "Pride Promise: du sparer 10% ved at booke direkte hos os.",
+    "prideNote": "Price Promise: du sparer 10% ved at booke direkte hos os.",
     "hotlinePrompt": "Vil du hellere have et menneske til det?"
   },
   "rescue": {
@@ -172,7 +172,7 @@
     "gradedCertLabel": "Se certifikat",
     "managedTitle": "Professionelt drevet",
     "managedDescription": "Systemer på hotelniveau, ejerledet omsorg",
-    "directTitle": "Vores Pride Promise",
+    "directTitle": "Vores Price Promise",
     "directDescription": "10% rabat, kun ved direkte booking"
   },
   "whyBookDirect": {
@@ -181,7 +181,7 @@
     "intro": "At booke direkte hos Urban Elephant betyder en bedre pris, et rigtigt menneske i den anden ende og de små ekstraer, som hotelbookingsider ikke kan formidle.",
     "items": {
       "rates": {
-        "title": "Vores Pride Promise",
+        "title": "Vores Price Promise",
         "description": "10% rabat på enhver pris, hver gang du booker direkte hos os. Ingen koder, ingen betingelser."
       },
       "offers": {
@@ -256,7 +256,7 @@
     "faqMore": "Flere spørgsmål? Se den <faq>fulde FAQ</faq> eller <wa>WhatsApp Guest Relations</wa>.",
     "galleryEyebrow": "Galleri",
     "galleryHeading": "Flere udsigter.",
-    "bookDirectGuarantee": "Pride Promise · 10% rabat direkte",
+    "bookDirectGuarantee": "Price Promise · 10% rabat direkte",
     "onBree": {
       "name": "Urban Elephant on Bree",
       "tagline": "16 On Bree",
@@ -281,7 +281,7 @@
       "description": "Mød The Rose: Urban Elephants seneste blikfang på 117 Strand Street, Cape Town.",
       "body": "Fra Taffelbjerget til Lion's Head, det farverige Bo-Kaap til det endeløse Atlanterhav, er 360-graders udsigten virkelig næste niveau. Morgenkaffe ved solopgang eller udsigt ved solnedgang? Ja tak."
     },
-    "pridePromiseNote": "Pride Promise: 10% rabat ved direkte booking",
+    "pridePromiseNote": "Price Promise: 10% rabat ved direkte booking",
     "bookShort": "Book",
     "bookDirect": "Book direkte",
     "exploreApartments": "Se lejlighederne",
@@ -313,8 +313,23 @@
     ],
     "guestAppCta": "Oplev vores gæsteapp",
     "finalCtaHeading": "Gør {name} til din adresse i Cape Town.",
-    "finalCtaBody": "Book direkte hos Urban Elephant, og Pride Promise giver dig 10% rabat.",
-    "finalCtaBodyOpening": "Booking åbner snart. Skriv til os på WhatsApp, så giver vi besked, så snart den gør."
+    "finalCtaBody": "Book direkte hos Urban Elephant, og Price Promise giver dig 10% rabat.",
+    "finalCtaBodyOpening": "Booking åbner snart. Skriv til os på WhatsApp, så giver vi besked, så snart den gør.",
+    "launchBadge": "Helt nyt · Billeder af lejlighederne kommer snart",
+    "ownerEyebrow": "Ejer du en lejlighed i {name}?",
+    "ownerHeading": "Bliv en af de første hos Urban Elephant i {name}.",
+    "ownerLead": "{name} er helt nyt, og vi inviterer ejerne i bygningen til at tage deres lejligheder med i Urban Elephant-familien. Det kører ligesom 16 On Bree: Vi indretter og fotograferer din lejlighed, fylder kalenderen, byder hver gæst velkommen og holder den skinnende ren. Du ejer den; vi klarer resten.",
+    "ownerListIntro": "Det tager vi os af:",
+    "ownerItems": [
+      "Indretning, møbler og fotografering",
+      "Bookinger på alle kanaler plus vores egne direkte gæster",
+      "En personlig velkomst og vores gæsteapp til hver gæst",
+      "Rengøring, vedligeholdelse og pålidelige leverandører",
+      "Din lejlighed under et etableret hotelbrand i Cape Town"
+    ],
+    "ownerCta": "Ansøg nu",
+    "ownerWhatsapp": "Skriv til os på WhatsApp",
+    "ownerWhatsappMessage": "Hej Urban Elephant, jeg ejer en lejlighed i {property} og vil gerne høre mere om at blive en del af jer."
   },
   "tours": {
     "title": "Ture & oplevelser",
@@ -634,7 +649,7 @@
           },
           "checkOut": {
             "q": "Hvornår er udtjekning?",
-            "a": "Udtjekning er kl. 10h30. Sen udtjekning kan arrangeres afhængigt af tilgængelighed."
+            "a": "Udtjekning er kl. 10h00. Sen udtjekning kan arrangeres afhængigt af tilgængelighed."
           },
           "reception": {
             "q": "Har I en reception?",

@@ -63,7 +63,7 @@ ${tours.map(tourLine).join("\n")}
 ## Guest information
 
 - Check-in: from 15h00 (early check-in subject to availability).
-- Check-out: 10h30 (late check-out subject to availability).
+- Check-out: 10h00 (late check-out subject to availability).
 - WiFi: free, high-speed, suitable for remote work and streaming.
 - Parking: varies by property. Free secure parking at The Docklands, R75/night at 16 On Bree, an additional charge at The Rose, and no on-site parking at Flamingo Express.
 - Air conditioning: in every apartment.

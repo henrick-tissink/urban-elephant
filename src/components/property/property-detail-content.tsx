@@ -133,6 +133,7 @@ export function PropertyDetailContent({ property, faqs = [] }: PropertyDetailCon
     .map((slug) => restaurants.find((r) => r.slug === slug))
     .filter((r): r is NonNullable<typeof r> => Boolean(r));
   const guestAppItems = t.raw("guestAppItems") as string[];
+  const ownerItems = property.ownerInvite ? (t.raw("ownerItems") as string[]) : [];
 
   return (
     <article className="bg-white">
@@ -166,6 +167,11 @@ export function PropertyDetailContent({ property, faqs = [] }: PropertyDetailCon
                   {pickOptional(property.location, locale)}
                 </span>
               </div>
+              {property.launch && (
+                <p className="inline-flex items-center rounded-full bg-white/15 px-4 py-1.5 mb-6 text-white text-[11px] uppercase tracking-[0.2em] font-medium backdrop-blur-sm">
+                  {t("launchBadge")}
+                </p>
+              )}
               <h1 className="text-white text-balance leading-[0.92]">
                 <span className="block text-[clamp(3.5rem,11vw,11rem)] font-light tracking-[-0.04em]">
                   {property.name}
@@ -235,6 +241,56 @@ export function PropertyDetailContent({ property, faqs = [] }: PropertyDetailCon
                 <p className="drop-cap text-stone-700 text-xl md:text-2xl leading-[1.55] font-light">
                   {lead}
                 </p>
+              </ScrollReveal>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* Owner invite: at launch, filling the building matters more than anything */}
+      {property.ownerInvite && (
+        <section className="py-20 lg:py-28 bg-[#24272a] text-white">
+          <div className="container mx-auto px-6 lg:px-12">
+            <div className="grid lg:grid-cols-12 gap-x-12 gap-y-10">
+              <ScrollReveal className="lg:col-span-6">
+                <p className="text-[var(--color-brand-mid)] uppercase tracking-[0.3em] text-xs mb-4">
+                  {t("ownerEyebrow", { name: property.name })}
+                </p>
+                <h2 className="text-3xl md:text-5xl lg:text-6xl font-light tracking-tight text-balance leading-[1.05]">
+                  {t("ownerHeading", { name: property.name })}
+                </h2>
+                <p className="text-white/75 text-base lg:text-lg leading-relaxed mt-6 max-w-xl">
+                  {t("ownerLead", { name: property.name })}
+                </p>
+                <div className="mt-8 flex flex-wrap items-center gap-3">
+                  <Button variant="primary" size="lg" asChild>
+                    <Link href="/property-application#apply">
+                      {t("ownerCta")}
+                      <ArrowRight className="w-4 h-4 ml-2" />
+                    </Link>
+                  </Button>
+                  <a
+                    href={whatsappLink(t("ownerWhatsappMessage", { property: property.name }))}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => track("whatsapp_click", { source: "property_owner_invite", property: property.name })}
+                    className="inline-flex h-12 items-center rounded-full border border-white/60 px-6 text-sm font-bold text-white transition-colors hover:bg-white/10"
+                  >
+                    <WhatsAppIcon className="w-4 h-4 mr-2" />
+                    {t("ownerWhatsapp")}
+                  </a>
+                </div>
+              </ScrollReveal>
+              <ScrollReveal className="lg:col-start-8 lg:col-span-5 lg:self-end">
+                <p className="text-white/60 text-sm mb-4">{t("ownerListIntro")}</p>
+                <ul className="space-y-3">
+                  {ownerItems.map((item) => (
+                    <li key={item} className="flex items-start gap-3 font-light">
+                      <Check className="w-4 h-4 mt-1 shrink-0 text-[var(--color-brand-mid)]" aria-hidden />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
               </ScrollReveal>
             </div>
           </div>
