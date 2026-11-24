@@ -480,10 +480,10 @@ export const allProperties: Property[] = [
       { provider: "booking.com", score: 8.4, year: 2026, pdf: "/awards/flamingo-express.pdf" },
     ],
   },
-  // The Landings: Niles' brief of 17 Nov 2026. Unlisted until photos and its
-  // Nightsbridge link arrive. No star grading, reviews or awards yet: TGCSA
-  // grading is in progress and the brief says not to borrow another
-  // property's. Add bookingUrl, heroImage and gallery, then drop `unlisted`.
+  // The Landings: Niles' brief of 17 Nov 2026. Unlisted until photos arrive.
+  // No star grading, reviews or awards yet: TGCSA grading is in progress and
+  // the brief says not to borrow another property's. Add heroImage and
+  // gallery, then drop `unlisted`.
   {
     _id: "property-the-landings",
     slug: "the-landings-cape-town",
@@ -491,6 +491,8 @@ export const allProperties: Property[] = [
     name: "The Landings",
     unlisted: true,
     launch: true,
+    // Niles, 24 Nov 2026: Nightsbridge bbid 40614.
+    bookingUrl: "https://book.nightsbridge.com/40614",
     ownerInvite: true,
     headline: {
       en: "Your Cape Town. Your Neighbourhood.",
