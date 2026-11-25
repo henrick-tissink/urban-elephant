@@ -134,9 +134,9 @@ export const siteSettings: SiteSettings = {
   contact: {
     email: "karin@urbanelephant.co.za",
     phone: "+27 21 300 1044",
-    whatsapp: "+27 72 618 8140",
+    whatsapp: "+27 81 540 4082",
     operationsHours: "Mon-Fri 9am-5pm",
-    afterHoursPhone: "+27 72 618 8140",
+    afterHoursPhone: "+27 81 540 4082",
   },
   address: {
     city: "Cape Town",

@@ -28,7 +28,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { ScrollReveal } from "@/components/animations/scroll-reveal";
 import type { SiteSettings } from "@/types";
 
-const GUEST_RELATIONS_WHATSAPP = "27726188140";
+const GUEST_RELATIONS_WHATSAPP = "27815404082";
 
 // Real owner reviews carried over from the original property-application page.
 // Treated as fixed brand quotes (kept in English across all locales).
@@ -150,7 +150,7 @@ export function PropertyApplicationContent({
   const afterHoursPhone =
     settings?.contact?.afterHoursPhone ||
     settings?.contact?.whatsapp ||
-    "+27 72 618 8140";
+    "+27 81 540 4082";
 
   return (
     <>

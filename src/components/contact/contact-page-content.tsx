@@ -14,7 +14,7 @@ import { ScrollReveal } from "@/components/animations/scroll-reveal";
 import { track } from "@/lib/analytics";
 import type { SiteSettings, PropertyCard } from "@/types";
 
-const GUEST_RELATIONS_WHATSAPP = "27726188140";
+const GUEST_RELATIONS_WHATSAPP = "27815404082";
 
 function buildWaPrefill(data: ContactFormData): string {
   const lines = [

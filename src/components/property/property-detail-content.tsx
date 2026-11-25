@@ -757,7 +757,7 @@ export function PropertyDetailContent({ property, faqs = [] }: PropertyDetailCon
                     ),
                     wa: (chunks) => (
                       <a
-                        href="https://wa.me/27726188140"
+                        href="https://wa.me/27815404082"
                         target="_blank"
                         rel="noreferrer"
                         className="text-[var(--color-brand-anchor)] hover:opacity-70 transition-opacity underline underline-offset-4"

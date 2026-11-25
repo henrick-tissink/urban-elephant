@@ -199,7 +199,7 @@ export function FaqPageContent() {
               </Button>
               <Button asChild variant="outline">
                 <a
-                  href="https://wa.me/27726188140"
+                  href="https://wa.me/27815404082"
                   target="_blank"
                   rel="noreferrer"
                 >

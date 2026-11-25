@@ -15,7 +15,8 @@ const POOL_PROPERTIES = new Set([
 const GYM_PROPERTIES = new Set(["16-on-bree", "the-rose"]);
 
 // Parking differs by property: Flamingo Express has none, The Docklands is
-// free, 16 On Bree is R75/night, and The Rose is paid at a rate that varies.
+// free, 16 On Bree is R75/night, The Rose is paid at a rate that varies,
+// and The Landings has none.
 type ParkingInfo = { type: "none" | "free" | "paid"; rate?: number };
 
 const PARKING: Record<string, ParkingInfo> = {
@@ -23,6 +24,7 @@ const PARKING: Record<string, ParkingInfo> = {
   "the-docklands": { type: "free" },
   "16-on-bree": { type: "paid", rate: 75 },
   "the-rose": { type: "paid" },
+  "the-landings-cape-town": { type: "none" },
 };
 
 function parkingAnswer(propName: string, parking: ParkingInfo): Localized<string> {
